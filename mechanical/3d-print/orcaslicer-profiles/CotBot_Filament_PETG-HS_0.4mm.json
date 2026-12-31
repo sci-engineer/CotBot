@@ -1,0 +1,108 @@
+{
+  "type": "filament",
+  "from": "User",
+  "version": "2.0.0.0",
+  "is_custom_defined": "1",
+  "name": "CotBot PETG-HS (High-Speed PETG 0.4mm)",
+  "filament_settings_id": [
+    "CotBot PETG-HS (High-Speed PETG 0.4mm)"
+  ],
+  "inherits": "",
+  "compatible_printers": [],
+  "filament_type": [
+    "PETG"
+  ],
+  "filament_vendor": [
+    "Generic"
+  ],
+  "filament_diameter": [
+    "1.75"
+  ],
+  "filament_density": [
+    "1.27"
+  ],
+  "filament_flow_ratio": [
+    "0.95"
+  ],
+  "filament_max_volumetric_speed": [
+    "16"
+  ],
+  "nozzle_temperature": [
+    "235"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "245"
+  ],
+  "nozzle_temperature_range_low": [
+    "225"
+  ],
+  "nozzle_temperature_range_high": [
+    "260"
+  ],
+  "hot_plate_temp": [
+    "75"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "80"
+  ],
+  "textured_plate_temp": [
+    "75"
+  ],
+  "textured_plate_temp_initial_layer": [
+    "80"
+  ],
+  "eng_plate_temp": [
+    "75"
+  ],
+  "eng_plate_temp_initial_layer": [
+    "80"
+  ],
+  "fan_min_speed": [
+    "20"
+  ],
+  "fan_max_speed": [
+    "50"
+  ],
+  "enable_overhang_bridge_fan": [
+    "1"
+  ],
+  "overhang_fan_speed": [
+    "100"
+  ],
+  "overhang_fan_threshold": [
+    "10%"
+  ],
+  "support_material_interface_fan_speed": [
+    "100"
+  ],
+  "close_fan_the_first_x_layers": [
+    "3"
+  ],
+  "full_fan_speed_layer": [
+    "4"
+  ],
+  "slow_down_layer_time": [
+    "8"
+  ],
+  "slow_down_min_speed": [
+    "15"
+  ],
+  "filament_retraction_length": [
+    "0.8"
+  ],
+  "filament_retraction_speed": [
+    "35"
+  ],
+  "filament_deretraction_speed": [
+    "30"
+  ],
+  "filament_z_hop": [
+    "0.4"
+  ],
+  "filament_wipe": [
+    "1"
+  ],
+  "filament_wipe_distance": [
+    "2"
+  ]
+}

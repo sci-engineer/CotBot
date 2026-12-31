@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CotBot™ v02.00 Robot Configurator &amp; BOM Builder</title>
+  <link rel="stylesheet" href="static/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <div>
+          <div class="brand-title-row">
+            <h1>CotBot™ Configurator</h1>
+            <span class="release-pill">Release v02.00</span>
+          </div>
+          <p class="subtitle">Hybrid Desktop HRI · Tabletop <code>AM-ARM200</code> · Mobile Diff-Drive + Scissor Lift · 100% Pure HTML/JS Static App</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button id="btnDownloadSchematicTop" class="btn btn-secondary" type="button" title="Download Markdown electrical schematic &amp; wiring spec for the selected configuration">
+          ⚡ Download Schematic (.md)
+        </button>
+        <button id="btnDownloadZipTop" class="btn btn-primary" type="button">
+          ⬇ Download BOM Bundle (.zip)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- LEFT COLUMN: CONFIGURATION & PRICING CONTROLS -->
+    <aside class="panel controls-panel">
+      <section class="card">
+        <div class="section-header">
+          <h2>1. Robot Configuration</h2>
+          <div class="segmented" role="tablist">
+            <button id="tabModeConfig" class="seg-btn active" type="button" data-mode="config">Full Robot</button>
+            <button id="tabModeModule" class="seg-btn" type="button" data-mode="module">Sub-Assembly</button>
+          </div>
+        </div>
+
+        <!-- Full Robot Config Mode -->
+        <div id="panelModeConfig">
+          <label class="field-label" for="configSelect">Released v02.00 Robot Configuration</label>
+          <select id="configSelect" class="select-input"></select>
+          <p id="configDesc" class="hint-text"></p>
+
+          <!-- Dynamic option controls -->
+          <div id="optHeadGroup" class="opt-group hidden">
+            <label class="field-label" for="headSelect">Robot Head (Arduino UNO Q 5&quot; Stereo)</label>
+            <select id="headSelect" class="select-input"></select>
+            <p id="headLockNote" class="badge-note hidden"></p>
+          </div>
+
+          <div id="optArmModeGroup" class="opt-group hidden">
+            <label class="field-label" for="armModeSelect">AM-ARM200 Manipulators (6+1 DOF · 52 cm · 1 kg)</label>
+            <select id="armModeSelect" class="select-input"></select>
+            <p class="hint-text">Open-source <code>AM-ARM200</code> (<code>3× STS3095</code> + <code>4× STS3215</code> per arm); symmetric towers allow adding a 2nd arm later.</p>
+          </div>
+
+          <div id="optSbcFullGroup" class="opt-group hidden">
+            <label class="field-label" for="sbcFullSelect">SBC Plinth Population (90 mm Tier — Always Included)</label>
+            <select id="sbcFullSelect" class="select-input"></select>
+            <p class="hint-text">In minimum Core mode, the 90 mm SBC plinth may hold just stereo speakers, amp &amp; right-corridor Buck-Boost DC-DC (no SBC board, rear <code>4010</code> fan, or Pmod headers required).</p>
+          </div>
+
+          <div id="optSbcAudioGroup" class="opt-group hidden">
+            <label class="field-label" for="sbcAudioSelect">Optional SBC Plinth HRI Stereo Audio Kit</label>
+            <select id="sbcAudioSelect" class="select-input"></select>
+            <p class="hint-text">Conversational stereo audio (<code>2× 52 mm 10 W</code> overhang-free twin-chamber speakers w/ center intake duct + <code>12 V TPA3110</code> amp fed directly by Head line-out, zero USB DAC needed).</p>
+          </div>
+
+          <div id="optBatteryPackGroup" class="opt-group hidden">
+            <label class="field-label" for="batteryPackSelect">Battery &amp; Switch Plinth Population (86 mm Tier)</label>
+            <select id="batteryPackSelect" class="select-input"></select>
+            <p class="hint-text">Run tethered via rear <code>XT60E-M</code> with ONLY the single <code>KCD4-203</code> rocker (<code>SW1: BATT / OFF / WALL</code>) + <code>25 A</code> fuse &amp; diode protection (using a <code>12 V</code> SMPS) — or install the <code>4S LiFePO4</code> pack(s) + LVC/MOSFET + INA226 V/I circuits anytime.</p>
+          </div>
+
+          <div id="optPsu12vGroup" class="opt-group hidden">
+            <label class="field-label" for="psu12vSelect">Optional 12 V AC-DC Power Supply (SMPS / Wall Adapter)</label>
+            <select id="psu12vSelect" class="select-input"></select>
+            <p id="psu12vHint" class="hint-text">Recommended tethered <code>12 V</code> power supply sized for this build (omit if running cordless or supplying your own bench PSU).</p>
+          </div>
+
+          <div id="optScissorLiftGroup" class="opt-group hidden">
+            <label class="field-label" for="scissorLiftSelect">Optional Motorized Double-X Scissor Lift + 60 mm Standoffs</label>
+            <select id="scissorLiftSelect" class="select-input"></select>
+            <p class="hint-text">Base alone ends at the <code>Z = 230 mm</code> sensor plate (<code>180 mm</code> battery bay + rib M3 rack grid). Adding the <code>TR12×2</code> Scissor Lift includes its lower <code>480×480 mm</code> mounting plate (<code>mobility_upper_deck</code>) plus the <code>6× 60 mm 2020</code> standoffs forming the open Sensor Mezzanine (<code>536–891 mm</code> · <code>355 mm</code> stroke).</p>
+          </div>
+        </div>
+
+        <!-- Standalone Sub-Assembly Mode -->
+        <div id="panelModeModule" class="hidden">
+          <label class="field-label" for="moduleSelect">Standalone v02.00 Sub-Assembly</label>
+          <select id="moduleSelect" class="select-input"></select>
+          <div class="qty-row">
+            <label class="field-label" for="moduleQty">Quantity</label>
+            <input id="moduleQty" class="num-input" type="number" min="1" max="20" value="1" />
+          </div>
+          <p id="moduleDesc" class="hint-text"></p>
+        </div>
+      </section>
+
+      <!-- PRICING PROFILE CARD -->
+      <section class="card">
+        <div class="section-header">
+          <h2>2. Regional &amp; Custom Pricing</h2>
+        </div>
+
+        <div class="segmented segmented-full" role="tablist">
+          <button id="tabPriceApp" class="seg-btn active" type="button" data-price-mode="app">App Regional Prices</button>
+          <button id="tabPriceUpload" class="seg-btn" type="button" data-price-mode="upload">Upload User Profile</button>
+        </div>
+
+        <div class="opt-group">
+          <label class="field-label" for="seedProfileSelect">
+            <span id="seedProfileLabel">Regional Seed Price Profile</span>
+          </label>
+          <select id="seedProfileSelect" class="select-input"></select>
+          <p id="seedProfileDesc" class="hint-text"></p>
+          <div class="link-row">
+            <a id="linkDownloadSeedCsv" class="chip-link" href="seed_profiles/us_usd.csv" download="cotbot-v02-price-profile-us_usd.csv">⬇ Download Seed CSV</a>
+            <a id="linkDownloadSeedJson" class="chip-link" href="seed_profiles/us_usd.json" download="cotbot-v02-price-profile-us_usd.json">⬇ Download Seed JSON</a>
+          </div>
+        </div>
+
+        <!-- User Price Upload Area -->
+        <div id="uploadPricePanel" class="upload-box hidden">
+          <p class="upload-title">Upload your <code>user-price-profile</code> (.csv or .json)</p>
+          <p id="uploadPartCountHint" class="hint-text">
+            Override all catalog parts or just a handful of <code>part_id</code> rows — omitted parts fall back to the regional profile above.
+          </p>
+          <input id="userPriceFile" type="file" accept=".csv,.json,text/csv,application/json" class="file-input" />
+          <div id="uploadStatus" class="upload-status hidden"></div>
+          <div class="link-row">
+            <a id="linkTemplateFullCsv" class="chip-link" href="user-price-profiles/user-price-profile.csv" download="user-price-profile.csv">📄 Full Template CSV</a>
+            <a id="linkTemplateFullJson" class="chip-link" href="user-price-profiles/user-price-profile.json" download="user-price-profile.json">📄 Full Template JSON</a>
+            <a id="linkTemplatePartialCsv" class="chip-link" href="user-price-profiles/user-price-profile-partial-example.csv" download="user-price-profile-partial-example.csv">✨ 6-Part Override Example</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- DOWNLOAD CARD -->
+      <section class="card download-card">
+        <h2>3. Export Validated BOM &amp; Schematic</h2>
+        <p class="hint-text">
+          Generates a single <code>.zip</code> directly in your browser (zero server upload) containing:
+        </p>
+        <ul class="zip-list">
+          <li><code>bom_report.md</code> — Markdown report, <code>v02.00</code> print/laser specs &amp; cost summary</li>
+          <li><code>electronics_bom.csv</code> — Electronics parts &amp; pricing</li>
+          <li><code>mechanical_bom.csv</code> — Mechanical, 3D-print &amp; laser-cut parts</li>
+          <li><code id="zipSchematicName">schematic_02-tabletop-dual-am200.md</code> — Config Mermaid electrical schematic, pinouts &amp; charging guide</li>
+          <li><code>config_summary.json</code> — Structured JSON snapshot</li>
+        </ul>
+        <div class="export-actions">
+          <button id="btnDownloadZip" class="btn btn-primary btn-full" type="button">
+            ⬇ Download BOM + Schematic Bundle (.zip)
+          </button>
+          <button id="btnDownloadSchematic" class="btn btn-secondary btn-full" type="button">
+            ⚡ Download Schematic Only (.md)
+          </button>
+        </div>
+        <div class="link-row">
+          <a id="linkDownloadMasterSchematic" class="chip-link" href="#">⚡ Master Schematics Index &amp; I2C Map (.md)</a>
+        </div>
+      </section>
+    </aside>
+
+    <!-- RIGHT COLUMN: VISUALIZATION, COST SUMMARY & BOM TABLES -->
+    <section class="panel main-panel">
+      <div id="errorBanner" class="alert alert-error hidden"></div>
+      <div id="warningBanner" class="alert alert-warn hidden"></div>
+
+      <!-- VISUALIZATION CARD -->
+      <div class="card visual-card">
+        <div class="visual-header">
+          <div>
+            <h2 id="buildTitle">Loading configuration…</h2>
+            <div id="activeConfigBadges" class="active-badges hidden"></div>
+            <p id="buildDescription" class="hint-text"></p>
+            <p id="walkthroughBadge" class="walkthrough-tag hidden"></p>
+          </div>
+          <div class="segmented" role="tablist">
+            <button id="tabViewSplit" class="seg-btn active" type="button" data-view="split">Split View</button>
+            <button id="tabViewBlueprint" class="seg-btn" type="button" data-view="blueprint">Live Blueprint</button>
+            <button id="tabViewRender" class="seg-btn" type="button" data-view="render">CAD Render</button>
+          </div>
+        </div>
+
+        <div id="visualGrid" class="visual-grid view-split">
+          <!-- Dynamic Interactive SVG Blueprint -->
+          <div id="blueprintPane" class="visual-pane blueprint-pane">
+            <div class="pane-label">Live Interactive v02.00 Assembly Blueprint</div>
+            <div id="svgStage" class="svg-stage"></div>
+          </div>
+
+          <!-- Real Studio CAD Render -->
+          <div id="renderPane" class="visual-pane render-pane">
+            <div class="pane-label">Release v02.00 Studio CAD Render</div>
+            <img id="cadRenderImg" src="" alt="CotBot v02.00 CAD studio render" />
+            <div id="renderCaption" class="render-caption"></div>
+          </div>
+        </div>
+
+        <!-- Spec Strip (6 Release v02.00 Pills) -->
+        <div class="spec-strip">
+          <div class="spec-pill"><span>Height / Stroke</span><strong id="specHeight">—</strong></div>
+          <div class="spec-pill"><span>Footprint</span><strong id="specFootprint">—</strong></div>
+          <div class="spec-pill"><span>3D Print (PETG-HS)</span><strong id="specPetg">—</strong></div>
+          <div class="spec-pill"><span>Laser-Cut Flat Plates</span><strong id="specLaser">—</strong></div>
+          <div class="spec-pill"><span>Kinematics / ROS 2</span><strong id="specDof">—</strong></div>
+          <div class="spec-pill"><span>Active Pricing</span><strong id="specPriceSource">—</strong></div>
+        </div>
+
+        <div id="policyNotesBox" class="policy-box hidden"></div>
+      </div>
+
+      <!-- COST SUMMARY KPI STRIP -->
+      <div class="kpi-grid">
+        <div class="kpi-card kpi-elec">
+          <span class="kpi-label">Electronic BOM</span>
+          <strong id="kpiElecTotal" class="kpi-value">—</strong>
+          <small id="kpiElecCount">— unique parts</small>
+        </div>
+        <div class="kpi-card kpi-mech">
+          <span class="kpi-label">Mechanical &amp; Fabrication BOM</span>
+          <strong id="kpiMechTotal" class="kpi-value">—</strong>
+          <small id="kpiMechCount">— unique parts</small>
+        </div>
+        <div class="kpi-card kpi-grand">
+          <span class="kpi-label">Estimated DIY COTS Total</span>
+          <strong id="kpiGrandTotal" class="kpi-value">—</strong>
+          <small id="kpiGrandSub">—</small>
+        </div>
+      </div>
+
+      <!-- SEPARATED ELECTRONIC / MECHANICAL BOM INSPECTOR -->
+      <div class="card bom-card">
+        <div class="bom-toolbar">
+          <div class="segmented" role="tablist">
+            <button id="tabBomElec" class="seg-btn active" type="button" data-bom="electronic">
+              Electronic BOM (<span id="badgeElecCount">0</span>)
+            </button>
+            <button id="tabBomMech" class="seg-btn" type="button" data-bom="mechanical">
+              Mechanical BOM (<span id="badgeMechCount">0</span>)
+            </button>
+          </div>
+          <input id="bomSearch" class="search-input" type="search" placeholder="Filter parts by ID, name, module, or supplier…" />
+        </div>
+
+        <div class="table-wrap">
+          <table class="bom-table">
+            <thead>
+              <tr>
+                <th>Part ID</th>
+                <th>Module</th>
+                <th>Component &amp; Spec</th>
+                <th class="num">Qty</th>
+                <th class="num">Unit</th>
+                <th class="num">Total</th>
+                <th>Sourcing</th>
+              </tr>
+            </thead>
+            <tbody id="bomTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="static/js/catalog_data.js"></script>
+  <script src="static/js/zip_writer.js"></script>
+  <script src="static/js/engine.js"></script>
+  <script src="static/js/app.js"></script>
+</body>
+</html>

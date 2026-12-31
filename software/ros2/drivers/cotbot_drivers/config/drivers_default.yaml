@@ -1,0 +1,16 @@
+cotbot_head_driver:
+  ros__parameters:
+    head_url: "http://192.168.7.2:8080"
+    token: ""
+    poll_hz: 20.0
+    publish_joint_states_topic: "/joint_states"
+    mock_hardware: false
+
+cotbot_dual_arm_driver:
+  ros__parameters:
+    left_bus_port: "/dev/ttyACM0"
+    right_bus_port: "/dev/ttyACM1"
+    baudrate: 1000000
+    rate_hz: 50.0
+    publish_joint_states_topic: "/joint_states"
+    mock_hardware: false

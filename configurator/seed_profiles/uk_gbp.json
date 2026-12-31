@@ -1,0 +1,1222 @@
+{
+  "profile_id": "uk_gbp",
+  "profile_name": "United Kingdom (GBP)",
+  "region": "United Kingdom",
+  "currency": "GBP",
+  "symbol": "£",
+  "decimals": 2,
+  "description": "UK indicative pricing incl. VAT allowance (The Pi Hut, Pimoroni, RS UK, Amazon UK).",
+  "part_count": 121,
+  "prices": [
+    {
+      "part_id": "COM-001",
+      "name": "Waveshare Industrial USB 3.2 Gen1 Hub",
+      "module": "base_core",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 23.0,
+      "sourcing": "Waveshare / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Base USB backbone on tray_base_hub"
+    },
+    {
+      "part_id": "COM-002",
+      "name": "Waveshare ST3215-HS Serial Bus Servo",
+      "module": "base_core",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 22.5,
+      "sourcing": "Waveshare / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Pan and tilt actuators driven by ESP32-P4 bus #1"
+    },
+    {
+      "part_id": "COM-003",
+      "name": "Waveshare ESP32-P4-Core-DEV-KIT",
+      "module": "base_core",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 9.0,
+      "sourcing": "Waveshare / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Deterministic real-time base controller on tray_base_ctrl"
+    },
+    {
+      "part_id": "COM-004",
+      "name": "Base Perfboard & 74AHCT126 3-Bus Servo Interface Kit",
+      "module": "base_core",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 4.1,
+      "sourcing": "DigiKey / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Eliminates 3x discrete Bus Servo Driver boards (Neck + L/R Arms)"
+    },
+    {
+      "part_id": "COM-005",
+      "name": "INMP441 Circular I2S MEMS Microphone",
+      "module": "base_core",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 2.0,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Quiet fan-free & speaker-free Base acoustic zone"
+    },
+    {
+      "part_id": "COM-006",
+      "name": "HLK-LD2420 24 GHz Human Presence Radar",
+      "module": "base_core",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 3.7,
+      "sourcing": "AliExpress / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Clamped in base_front_sensor_bar on ESP32-P4 UART 4"
+    },
+    {
+      "part_id": "COM-007",
+      "name": "Compact USB 3.0 to Gigabit Ethernet Dongle + D-Series RJ45",
+      "module": "base_core",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 10.7,
+      "sourcing": "Amazon UK / DigiKey / The Pi Hut / Pimoroni",
+      "notes": "Wired Gigabit LAN pass-through at rear X=-66 mm"
+    },
+    {
+      "part_id": "COM-008",
+      "name": "USB 3.0 Type-A M-F Extension Cable",
+      "module": "base_core",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 5.7,
+      "sourcing": "Amazon UK / Flipkart",
+      "notes": "Allows external PC host override of Base USB hub"
+    },
+    {
+      "part_id": "COM-009",
+      "name": "4-Pin Molex Mini-Fit Jr. Panel-Mount Signal Set",
+      "module": "base_core",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 3.3,
+      "sourcing": "DigiKey / Mouser / The Pi Hut / Pimoroni",
+      "notes": "Arm L/R servo buses + CAN-FD H/L rear outputs (X=+50/+70)"
+    },
+    {
+      "part_id": "COM-010",
+      "name": "Short Flexible Internal USB Cables",
+      "module": "base_core",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 3.3,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Flexible coaxial pan/tilt & hub interconnects"
+    },
+    {
+      "part_id": "COM-011",
+      "name": "Hookup Wire and Crimp Terminal Kit",
+      "module": "base_core",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 6.6,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Internal power & signal harness across rear wire trunk"
+    },
+    {
+      "part_id": "COM-015",
+      "name": "6808-2RS Thin-Section Ball Bearing",
+      "module": "base_core",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 4.1,
+      "sourcing": "Amazon UK / VXB / IndiaMART",
+      "notes": "Pan Cartridge & neck_yoke teardrop seats"
+    },
+    {
+      "part_id": "COM-016",
+      "name": "Hybrid Core Base 3.0 mm Laser-Cut Panels",
+      "module": "base_core",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 9.8,
+      "sourcing": "SendCutSend / Ponoko / The Pi Hut / Pimoroni",
+      "notes": "Never laser-cut ABS or PVC; universal 75x M3 grid floor"
+    },
+    {
+      "part_id": "COM-018",
+      "name": "M3 Brass Heat-Set Insert Pack",
+      "module": "base_core",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 6.6,
+      "sourcing": "CNC Kitchen / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Head/yoke/hubs only (0 brass inserts in hybrid base/plinth shells)"
+    },
+    {
+      "part_id": "COM-019",
+      "name": "M2 Brass Heat-Set Insert Pack",
+      "module": "base_core",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 5.3,
+      "sourcing": "CNC Kitchen / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "IMU + head clips + small board mounts"
+    },
+    {
+      "part_id": "COM-020",
+      "name": "Core Hybrid M5/M3/M2 Fastener Captive-Nut & Magnet Kit",
+      "module": "base_core",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 13.1,
+      "sourcing": "Amazon UK / RS Components UK / The Pi Hut / Pimoroni",
+      "notes": "Hybrid cheeks + Pan Cartridge + 14x head_rear captive M3 nuts"
+    },
+    {
+      "part_id": "COM-022",
+      "name": "PETG-HS 1.75 mm Filament Spool",
+      "module": "base_core",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 16.4,
+      "sourcing": "Overture / eSUN / The Pi Hut / Pimoroni",
+      "notes": "2x 1 kg covers base + yoke + head_rear + head"
+    },
+    {
+      "part_id": "COV-001",
+      "name": "Hybrid Bottom Cover 3.0 mm Laser-Cut Panels",
+      "module": "plinth_bottom_cover",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 3.7,
+      "sourcing": "SendCutSend / Ponoko / The Pi Hut / Pimoroni",
+      "notes": "Pairs w/ cheek_19mm_bottom L/R (omit on plinth_mobility)"
+    },
+    {
+      "part_id": "COV-002",
+      "name": "Bottom Cover Captive-Nut Hardware & Rubber Feet",
+      "module": "plinth_bottom_cover",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 2.9,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Flush 19 mm holeless desktop cover hardware"
+    },
+    {
+      "part_id": "PLM-001",
+      "name": "plinth_mobility 3DP PETG-HS Structural Adapter",
+      "module": "plinth_mobility",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 9.0,
+      "sourcing": "Overture / eSUN / The Pi Hut / Pimoroni",
+      "notes": "Shared adapter for Tabletop AM-ARM200 & Mobile Scissor Base"
+    },
+    {
+      "part_id": "PLM-002",
+      "name": "plinth_mobility Mounting Fastener Kit",
+      "module": "plinth_mobility",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 5.3,
+      "sourcing": "Amazon UK / RS Components UK / The Pi Hut / Pimoroni",
+      "notes": "Bolts hybrid torso onto 600x330 plate or scissor_mount_plate"
+    },
+    {
+      "part_id": "ARD-001",
+      "name": "Arduino UNO Q (4 GB)",
+      "module": "head_ard",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 48.4,
+      "sourcing": "Arduino / DigiKey / The Pi Hut / Pimoroni",
+      "notes": "Onboard Linux + MCU on ard_tray_uno_q_media"
+    },
+    {
+      "part_id": "ARD-002",
+      "name": "Arduino UNO Media Carrier",
+      "module": "head_ard",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 20.5,
+      "sourcing": "Arduino / DigiKey / The Pi Hut / Pimoroni",
+      "notes": "Dual stereo CSI + DSI + line-out carrier"
+    },
+    {
+      "part_id": "ARD-004",
+      "name": "Waveshare 5-DSI-TOUCH-A 5.0-inch Touch LCD",
+      "module": "head_ard",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 45.1,
+      "sourcing": "Waveshare / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Mounts in ard-mod/ard_head_front.3mf w/ 4x ard_lcd_clip"
+    },
+    {
+      "part_id": "ARD-005",
+      "name": "IMX219 8MP MIPI-CSI Camera Module",
+      "module": "head_ard",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 20.5,
+      "sourcing": "Arducam / Waveshare / The Pi Hut / Pimoroni",
+      "notes": "Protected by twin magnetic N52 ard_camera_shutter"
+    },
+    {
+      "part_id": "ARD-006",
+      "name": "22-Pin 0.5 mm CSI FFC Ribbon Cables",
+      "module": "head_ard",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 2.0,
+      "sourcing": "Arducam / The Pi Hut / Pimoroni",
+      "notes": "Dual CSI0/CSI1 FFC ribbons"
+    },
+    {
+      "part_id": "ARD-007",
+      "name": "Ultra-Quiet 40x40x10 mm 5V 4-Pin PWM Ceiling Fan",
+      "module": "head_ard",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 12.3,
+      "sourcing": "Noctua / Amazon UK / DigiKey",
+      "notes": "Mounts in unchanged head_rear ceiling plenums (<0.13 uT @ IMU)"
+    },
+    {
+      "part_id": "ARD-008",
+      "name": "Shielded 3.5 mm Stereo Speaker Line-Out Cable",
+      "module": "head_ard",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 2.0,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Routes Media Carrier audio directly to SBC TPA3110 amp"
+    },
+    {
+      "part_id": "ARD-009",
+      "name": "CAN-FD Transceiver Module",
+      "module": "head_ard",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 3.7,
+      "sourcing": "Waveshare / DigiKey / The Pi Hut / Pimoroni",
+      "notes": "CAN-FD bus on ard_tray_uno_q_media lower strip"
+    },
+    {
+      "part_id": "ARD-011",
+      "name": "VL53L5CX 8x8 Multizone ToF Imager Breakout",
+      "module": "head_ard",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 20.5,
+      "sourcing": "SparkFun / The Pi Hut / Pimoroni",
+      "notes": "Zero-parallax center ToF clamped by mirror-symmetric ard_sensor_bar"
+    },
+    {
+      "part_id": "ARD-013",
+      "name": "Adafruit BNO085 / BNO086 9-DOF Fused IMU Breakout",
+      "module": "head_ard",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 23.8,
+      "sourcing": "Adafruit / DigiKey / The Pi Hut / Pimoroni",
+      "notes": "Zero head speaker magnets; 123-140 mm clear of ceiling fans"
+    },
+    {
+      "part_id": "ARD-014",
+      "name": "Qwiic / JST-SH 4-Pin Cables",
+      "module": "head_ard",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 1.25,
+      "sourcing": "SparkFun / Adafruit / The Pi Hut / Pimoroni",
+      "notes": "I2C sensor daisy chain"
+    },
+    {
+      "part_id": "ARD-015",
+      "name": "ard-mod Head PETG-HS Filament Allowance",
+      "module": "head_ard",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 2.3,
+      "sourcing": "Overture / eSUN / The Pi Hut / Pimoroni",
+      "notes": "Support-free Z=0 ard-mod prints"
+    },
+    {
+      "part_id": "DCD-001",
+      "name": "LTC3780 14A Auto Buck-Boost Regulator",
+      "module": "plinth_dcdc",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 13.9,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Mounts on 3x tray_dcdc_ltc on universal M3 grid"
+    },
+    {
+      "part_id": "DCD-002",
+      "name": "5V 5A Step-Down DC-DC Buck Converter",
+      "module": "plinth_dcdc",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 2.9,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Mounts on tray_dcdc_5v_fan"
+    },
+    {
+      "part_id": "DCD-003",
+      "name": "60x60x15 mm 4-Pin PWM Axial Intake Fan",
+      "module": "plinth_dcdc",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 4.5,
+      "sourcing": "Amazon UK / DigiKey / The Pi Hut / Pimoroni",
+      "notes": "Replaces separate 54 mm cooling plinth (-54 mm stack height)"
+    },
+    {
+      "part_id": "DCD-004",
+      "name": "Adafruit EMC2101 I2C PWM Fan Controller + Splitter",
+      "module": "plinth_dcdc",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 7.0,
+      "sourcing": "Adafruit / DigiKey / The Pi Hut / Pimoroni",
+      "notes": "Mounts on tray_dcdc_pwm controlled by Base ESP32-P4 I2C"
+    },
+    {
+      "part_id": "DCD-005",
+      "name": "XT60E-M Panel-Mount 12V Arm Power Output Set",
+      "module": "plinth_dcdc",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 4.9,
+      "sourcing": "Amazon UK / DigiKey / The Pi Hut / Pimoroni",
+      "notes": "Isolated Left & Right 12V arm power outputs"
+    },
+    {
+      "part_id": "DCD-006",
+      "name": "Hybrid DCDC Plinth 3.0 mm Laser-Cut Panels",
+      "module": "plinth_dcdc",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 5.3,
+      "sourcing": "SendCutSend / Ponoko / The Pi Hut / Pimoroni",
+      "notes": "Pairs w/ support-free cheek_78mm L/R (ZERO rockers)"
+    },
+    {
+      "part_id": "DCD-007",
+      "name": "Hybrid DCDC Plinth PETG-HS & Captive-Nut Fasteners",
+      "module": "plinth_dcdc",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 6.6,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "0 shell brass inserts; 0.00 g supports"
+    },
+    {
+      "part_id": "BAT-001",
+      "name": "4S 12.8V 18-24Ah 3C LiFePO4 Battery Pack + BMS",
+      "module": "plinth_bat_pack",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 50.8,
+      "sourcing": "Amazon UK / AliExpress / IndiaMART",
+      "notes": "Optional on Desktop Core; 2x isolated packs standard on Tabletop & Mobile"
+    },
+    {
+      "part_id": "BAT-002",
+      "name": "Low-Voltage Cutoff & 40-60A MOSFET Pilot Relay Module",
+      "module": "plinth_bat_pack",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 8.2,
+      "sourcing": "Amazon UK / DigiKey / The Pi Hut / Pimoroni",
+      "notes": "Optional on tethered Desktop Core; protects SW1 & pack under battery/arm surge"
+    },
+    {
+      "part_id": "BAT-003",
+      "name": "25A Automotive Blade Fuse + 10SQ045 Diode + Inline XT60",
+      "module": "plinth_bat_tethered",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 3.7,
+      "sourcing": "Amazon UK / DigiKey / The Pi Hut / Pimoroni",
+      "notes": "Mandatory overcurrent & reverse-polarity protection (tethered & cordless)"
+    },
+    {
+      "part_id": "BAT-004",
+      "name": "XT60E-M Direct Power Input + DC-099 M8 Charge Barrel Jack",
+      "module": "plinth_bat_tethered",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 2.7,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Unified bench/tethered power inlet & battery charging rear ports"
+    },
+    {
+      "part_id": "BAT-005",
+      "name": "KCD4-203 3-Pos Rocker Switch (SW1: BATT/OFF/WALL) + 7.5A Charge Fuse & Jack Cap",
+      "module": "plinth_bat_tethered",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 3.6,
+      "sourcing": "Amazon UK / DigiKey / The Pi Hut / Pimoroni",
+      "notes": "ONLY plinth tier carrying a front switch across entire robot (cold break-before-make selector; center = true OFF)"
+    },
+    {
+      "part_id": "BAT-007",
+      "name": "USB/I2C Battery Voltage & Current Monitor",
+      "module": "plinth_bat_pack",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 6.1,
+      "sourcing": "Adafruit / The Pi Hut / Pimoroni",
+      "notes": "Optional on tethered Desktop Core; reports live pack voltage & current"
+    },
+    {
+      "part_id": "BAT-008",
+      "name": "22 mm Hook-and-Loop Battery Retention Straps",
+      "module": "plinth_bat_pack",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 1.25,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Locks 4S LiFePO4 pack cleanly on universal M3 grid"
+    },
+    {
+      "part_id": "BAT-009",
+      "name": "Hybrid Battery Plinth 3.0 mm Laser-Cut Panels",
+      "module": "plinth_bat_tethered",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 5.3,
+      "sourcing": "SendCutSend / Ponoko / The Pi Hut / Pimoroni",
+      "notes": "Pairs w/ support-free cheek_86mm L/R"
+    },
+    {
+      "part_id": "BAT-010",
+      "name": "Hybrid Battery Plinth PETG-HS & Captive-Nut Fasteners",
+      "module": "plinth_bat_tethered",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 5.7,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "0 shell brass inserts; 0.00 g supports"
+    },
+    {
+      "part_id": "SBC-001",
+      "name": "SBC Plinth Buck-Boost / USB-C PD Power Converter",
+      "module": "plinth_sbc_min",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 9.8,
+      "sourcing": "Amazon UK / Pololu / The Pi Hut / Pimoroni",
+      "notes": "Included in minimal SBC plinth (speakers+amp+DC-DC) & full Edge-AI SBC plinth"
+    },
+    {
+      "part_id": "SBC-002",
+      "name": "Quiet 40x40x10 mm 5V PWM Rear Exhaust Fan",
+      "module": "plinth_sbc_io_fan",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 9.8,
+      "sourcing": "Noctua / Amazon UK / DigiKey",
+      "notes": "Pulls cool air through SBC front center intake duct (full Edge-AI SBC mode)"
+    },
+    {
+      "part_id": "SBC-003",
+      "name": "Female 12-Pin (2x6) Pmod I/O Header",
+      "module": "plinth_sbc_io_fan",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 2.0,
+      "sourcing": "DigiKey / Mouser / The Pi Hut / Pimoroni",
+      "notes": "Dual rear SBC Pmod headers (full Edge-AI SBC mode)"
+    },
+    {
+      "part_id": "SBC-004",
+      "name": "Hybrid SBC Plinth 3.0 mm Laser-Cut Panels",
+      "module": "plinth_sbc_min",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 5.3,
+      "sourcing": "SendCutSend / Ponoko / The Pi Hut / Pimoroni",
+      "notes": "Pairs w/ support-free cheek_90mm L/R (ALWAYS in Core"
+    },
+    {
+      "part_id": "SBC-005",
+      "name": "Hybrid SBC Plinth PETG-HS & Captive-Nut Fasteners",
+      "module": "plinth_sbc_min",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 6.6,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "0 shell brass inserts; excludes user SBC"
+    },
+    {
+      "part_id": "AUD-001",
+      "name": "52 mm (2-inch) 4-Ohm 5W-10W Neodymium Full-Range Speaker",
+      "module": "plinth_sbc_audio",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 3.7,
+      "sourcing": "Amazon UK / Parts Express / AliExpress / The Pi Hut / Pimoroni",
+      "notes": "Optional HRI Stereo Audio Kit in twin-chamber sbc_speaker_enclosure"
+    },
+    {
+      "part_id": "AUD-002",
+      "name": "TPA3110 2x15W 12V Class-D Stereo Amplifier Board",
+      "module": "plinth_sbc_audio",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 2.9,
+      "sourcing": "Amazon UK / AliExpress / The Pi Hut / Pimoroni",
+      "notes": "Fed directly by Head shielded stereo line-out (zero USB DAC needed!)"
+    },
+    {
+      "part_id": "AUD-004",
+      "name": "Passive 3.5 mm Ground-Loop Isolator & Speaker Lead Kit",
+      "module": "plinth_sbc_audio",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 3.7,
+      "sourcing": "Amazon UK / AliExpress / The Pi Hut / Pimoroni",
+      "notes": "Zero-hiss audio link & twisted L/R speaker + 12V power leads"
+    },
+    {
+      "part_id": "AUD-006",
+      "name": "SBC Audio 3DP PETG-HS Enclosure/Tray + EVA Gasket & M3 Hardware",
+      "module": "plinth_sbc_audio",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 3.7,
+      "sourcing": "Amazon UK / RS Components UK / The Pi Hut / Pimoroni",
+      "notes": "0.00 g print supports (0 overhangs); sbc/panel_front.dxf already includes twin 52 mm grilles"
+    },
+    {
+      "part_id": "AM2-001",
+      "name": "Feetech STS3095 High-Torque Bus Servo",
+      "module": "arm_am200_single",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 42.6,
+      "sourcing": "Feetech / AliExpress / The Pi Hut / Pimoroni",
+      "notes": "High-torque lower joints (1 kg payload at 52 cm reach)"
+    },
+    {
+      "part_id": "AM2-002",
+      "name": "Feetech STS3215 Serial Bus Servo",
+      "module": "arm_am200_single",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 18.0,
+      "sourcing": "Feetech / Waveshare / The Pi Hut / Pimoroni",
+      "notes": "6+1 DOF wrist & gripper actuators"
+    },
+    {
+      "part_id": "AM2-003",
+      "name": "AM-ARM200 Power & Signal Harness (Parallel J1-J3 Trunk)",
+      "module": "arm_am200_single",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 9.8,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Do NOT power all 7 servos serially through J1 5264-3P pins (8-14A load); split 12V/GND at arm base to J1/J2/J3!"
+    },
+    {
+      "part_id": "AM2-004",
+      "name": "AM-ARM200 PETG-HS Links & Fastener Kit",
+      "module": "arm_am200_single",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 19.7,
+      "sourcing": "Overture / eSUN / The Pi Hut / Pimoroni",
+      "notes": "Open-source AM-ARM200 (liyiteng/AM-ARM) geometry"
+    },
+    {
+      "part_id": "TTR-001",
+      "name": "Single Calibration Plate (600x330x5.0 mm 6061-T6 Al)",
+      "module": "tabletop_am200_rig",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 55.8,
+      "sourcing": "SendCutSend / The Pi Hut / Pimoroni / Local Laser",
+      "notes": "Keeps T_head_to_arm calibrated to +-0.1 mm; pairs w/ unified +210 mm arm_towers_mobile"
+    },
+    {
+      "part_id": "TTR-002",
+      "name": "Tabletop Non-Slip Rubber Feet & M4 Hardware",
+      "module": "tabletop_am200_rig",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 4.9,
+      "sourcing": "Amazon UK / RS Components UK / The Pi Hut / Pimoroni",
+      "notes": "Elevates 600x330 calibration plate 18 mm above desk (clears M5 tower bolt heads)"
+    },
+    {
+      "part_id": "MOB-001",
+      "name": "25.6V 24Ah 3C (8S4P) / 30Ah 2C (8S2P) LiFePO4 Battery Pack + BMS",
+      "module": "mobility_diff_base",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 135.3,
+      "sourcing": "The Pi Hut / Pimoroni / Amazon UK / AliExpress",
+      "notes": "Rear-biased (Y=+114 mm) in 180 mm lower bay (29 mm top + 32.5 mm rear wire clearance!); dual-position M5 clamp holes (156 mm primary + 210 mm alt); charges directly via pack native separate-port BMS connector!"
+    },
+    {
+      "part_id": "MOB-002",
+      "name": "6-6.5-inch (Ø165 mm) 24V 250-350W BLDC Hub Motor Wheel w/ Airless Tyre",
+      "module": "mobility_diff_base",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 28.7,
+      "sourcing": "Amazon UK / AliExpress / The Pi Hut / Pimoroni",
+      "notes": "Clamped in 10 mm stacked metal hub_axle_clamp.dxf on Compliant Rocker arms (swappable Option 2: 2x NEMA 23 + TB6600 + 3:1 gears + 6\" PU wheels)"
+    },
+    {
+      "part_id": "MOB-003",
+      "name": "BLDC Hall Hub Motor Driver (ZS-X11H 6-60V 400W / JYQD 12-36V 500W)",
+      "module": "mobility_diff_base",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 11.5,
+      "sourcing": "Amazon UK / Probots / The Pi Hut / Pimoroni / AliExpress",
+      "notes": "Mounts on swappable mob_tray_drv_zsx11h.3mf (or mob_tray_drv_tb6600_dual / foc_universal) on lower-deck 20x20 mm M3 grid; wide 6-60V input runs 24V or 36V hub wheels on 24V 8S LiFePO4 w/ MCU PID & odometry"
+    },
+    {
+      "part_id": "MOB-004",
+      "name": "Mobility Control MCU (STM32 Nucleo-G474RE / G431RB) + TJA1051 CAN-FD + INA226 + Base BNO085 IMU",
+      "module": "mobility_diff_base",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 41.8,
+      "sourcing": "DigiKey / Mouser / The Pi Hut / Pimoroni / Amazon UK",
+      "notes": "BNO085 mounts on deterministic Bay 1 datum (0 -170 52 mm) via mob_tray_imu_bno085.3mf (swappable mob_tray_imu_universal); MCU mounts on mob_tray_mcu_nucleo_g4 / uno_r4 / universal; runs height-safe tilt/E-Stop interlocks + EKF odometry + CAN-FD"
+    },
+    {
+      "part_id": "MOB-005",
+      "name": "Rear T-Wing E-Stop + 30A Switchable DC Breaker + Native Charge Grommet Kit",
+      "module": "mobility_diff_base",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 23.0,
+      "sourcing": "Amazon UK / DigiKey / The Pi Hut / Pimoroni",
+      "notes": "Outboard on T-shaped chassis_rear_bulkhead.dxf (Z=193 mm); uses battery native separate-port BMS charge connector (no XT60E-M or KCD4 charge switch!)"
+    },
+    {
+      "part_id": "MOB-006",
+      "name": "80x80x25 mm 24V Brushless Intake Cooling Fan",
+      "module": "mobility_diff_base",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 6.1,
+      "sourcing": "Amazon UK / DigiKey / The Pi Hut / Pimoroni",
+      "notes": "Bolts to chassis_front_bulkhead.dxf (4x M4x35)"
+    },
+    {
+      "part_id": "MOB-007",
+      "name": "2-Deck Diff-Drive 5.0 mm 6061-T6 Al Laser-Cut Plate Pack",
+      "module": "mobility_diff_base",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 115.6,
+      "sourcing": "SendCutSend / The Pi Hut / Pimoroni / Local Laser",
+      "notes": "Base up to sensor plate (Z=230 mm / 180 mm battery bay w/ 29 mm top + 32.5 mm rear wire clearance & vertical rib rack grid for rigid L-shelves) + 10 mm stacked metal hub axle clamps; upper deck in scissor_lift"
+    },
+    {
+      "part_id": "MOB-008",
+      "name": "Mobility Base 2020/2040 Extrusions & Corner Gussets",
+      "module": "mobility_diff_base",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 21.3,
+      "sourcing": "Misumi / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Unified European 2020/2040 stock for 180 mm lower battery bay (6x 60 mm standoffs added w/ scissor lift)"
+    },
+    {
+      "part_id": "MOB-009",
+      "name": "Mobility 24V Protection, 9-36V->5V 5A Buck & Power Split Harness Kit",
+      "module": "mobility_diff_base",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 24.6,
+      "sourcing": "Amazon UK / DigiKey / The Pi Hut / Pimoroni",
+      "notes": "Mounts on Bay 4R 2-tier rib-rack corridor (Lower mob_tray_power_ina226 on deck + Upper gusseted L-shelf mob_tray_power_upper_protect_fuse bolted directly to 5mm Al rib via 5x M3x12 — ZERO flimsy standoffs & +69 mm clear of 360-deg casters; NEVER use AC TRIAC SSR-40DA on 24V DC!)"
+    },
+    {
+      "part_id": "MOB-010",
+      "name": "Ø75x26 mm Heavy-Duty Swivel Caster (H=95 mm)",
+      "module": "mobility_diff_base",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 7.0,
+      "sourcing": "Amazon UK / RS Components UK / The Pi Hut / Pimoroni",
+      "notes": "Bolts to caster_mount_plate.dxf + 45-deg 2040 risers"
+    },
+    {
+      "part_id": "MOB-011",
+      "name": "Compliant Rocker Suspension Hardware",
+      "module": "mobility_diff_base",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 12.3,
+      "sourcing": "Misumi / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "+8 mm droop / -6 mm bump threshold compliance (hub wheel internal bearings remove outrigger caps)"
+    },
+    {
+      "part_id": "MOB-012",
+      "name": "Diff-Drive PETG-HS Prints & Full Mobility Fastener Kit",
+      "module": "mobility_diff_base",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 31.2,
+      "sourcing": "Overture / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Includes 8x 2020 T-nuts + 25x M3x12 tray/rib-rack bolts + 4x M3x16 & 8x M3x10 cliff ToF mount bolts/nylocs (zero standoffs, zero shell brass inserts!)"
+    },
+    {
+      "part_id": "MOB-013",
+      "name": "Front & Rear VL53L5CX 8x8 Cliff / Obstacle ToF Imager + Qwiic Cable",
+      "module": "mobility_diff_base",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 22.1,
+      "sourcing": "SparkFun / The Pi Hut / Pimoroni / Amazon UK",
+      "notes": "Mounts on 2x 0.00 g-sup mob_cliff_tof_mount.3mf (35 deg down on 46x32.5 mm F/R windows; sweeps 11.3-86.5 cm for cliffs & low obstacles; 0-45 deg swap)"
+    },
+    {
+      "part_id": "SCI-001",
+      "name": "NEMA 23 2.2 N-m Stepper Motor (76 mm) + TB6600 Driver",
+      "module": "scissor_lift",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 26.2,
+      "sourcing": "Amazon UK / StepperOnline / The Pi Hut / Pimoroni",
+      "notes": "Side-mounted driving 2.5:1 (16T:40T m=1.5 13 mm) PETG-HS spur gears onto TR12x2 (bed->kitchen ~12 s)"
+    },
+    {
+      "part_id": "SCI-002",
+      "name": "Scissor Limit Switches & Pinch-Free Signal Wrap (Opt. VL53L4CD Height ToF)",
+      "module": "scissor_lift",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 7.8,
+      "sourcing": "Amazon UK / Pololu / Adafruit / The Pi Hut / Pimoroni",
+      "notes": "Horizontal perpendicular-approach lower (0 mm bed +4.5 mm clear at desk 50 mm!) & upper (361.3 mm clearing 355 mm high_shelf!) end-stops & ToF drop straight through aligned (-102 -162) (-148 +18) & (-70 -173) grommets to Bay 2L MCU (PB0/PC1 or A2/A3 + I2C)!"
+    },
+    {
+      "part_id": "SCI-003",
+      "name": "Zero-Bending Scissor 5.0 mm 6061-T6 Al Laser-Cut Plates",
+      "module": "scissor_lift",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 131.2,
+      "sourcing": "SendCutSend / The Pi Hut / Pimoroni / Local Laser",
+      "notes": "14 flat 2D laser-cut plates incl. lower scissor baseplate; tab-and-slot alignment (+-0.05 mm)"
+    },
+    {
+      "part_id": "SCI-004",
+      "name": "Scissor 2020/2040 Extrusion Rail & Crossbeam Pack",
+      "module": "scissor_lift",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 27.9,
+      "sourcing": "Misumi / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Zero sheet-metal bending guide rails & flat crossbeam"
+    },
+    {
+      "part_id": "SCI-005",
+      "name": "TR12x2 Self-Locking Leadscrew Thrust Bearing & 2.5:1 Gear Hardware Pack",
+      "module": "scissor_lift",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 31.2,
+      "sourcing": "Amazon UK / Misumi / The Pi Hut / Pimoroni",
+      "notes": "Single-start λ=3.31 deg unconditionally self-locking (300+ kgf); SF=3.0x collapsed / 4.5x desk Profile E spur stage"
+    },
+    {
+      "part_id": "SCI-006",
+      "name": "Ø10 mm Hardened Steel Shafts 6000-2RS Rollers & Collars",
+      "module": "scissor_lift",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 42.6,
+      "sourcing": "RS Components UK / Misumi / The Pi Hut / Pimoroni",
+      "notes": "Double-X truss axles + smooth track rollers"
+    },
+    {
+      "part_id": "MLS-001",
+      "name": "60 mm Mezzanine Mounting Standoff Kit (Base + Scissor Lift)",
+      "module": "mobility_lift_standoffs",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 6.6,
+      "sourcing": "Misumi / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Mounts scissor lift baseplate 60 mm above mobility_sensor_deck forming open 360-deg Sensor Mezzanine"
+    },
+    {
+      "part_id": "ATW-001",
+      "name": "Mobile +210 mm Arm Wings + Shear Webs + Tie-Bar (5 mm Al)",
+      "module": "arm_towers_mobile",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 55.8,
+      "sourcing": "SendCutSend / The Pi Hut / Pimoroni / Local Laser",
+      "notes": "Sets AM-ARM200 J2 shoulders cleanly below ard-mod stereo eyes"
+    },
+    {
+      "part_id": "ATW-002",
+      "name": "Mobile +210 mm 2020 Arm Tower Extrusions Bolts & PETG Collars",
+      "module": "arm_towers_mobile",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 29.5,
+      "sourcing": "Misumi / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Zero-waste 4x 1m 2020 total w/ chassis+scissor; closed-portal towers onto scissor_mount_plate"
+    },
+    {
+      "part_id": "PSU-001",
+      "name": "Mean Well LRS-350-12 12V 29A (350W) SMPS + Dual 12 AWG XT60 Harness",
+      "module": "psu_12v_smps_350w",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 27.9,
+      "sourcing": "DigiKey / Mouser / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Recommended tethered Tabletop dual AM-ARM200 power supply into batt #1/#2 rear XT60E-M (use LRS-200-12 17A for single arm)"
+    },
+    {
+      "part_id": "PSU-002",
+      "name": "Mean Well LRS-150-12 12V 12.5A (150W) SMPS + 14 AWG XT60 Harness",
+      "module": "psu_12v_smps_150w",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 18.0,
+      "sourcing": "DigiKey / Mouser / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Recommended tethered Desktop Core power supply into batt rear XT60E-M (no arms)"
+    },
+    {
+      "part_id": "PSU-003",
+      "name": "12V 8A (96W) Desktop AC-DC Power Adapter (5.5x2.1 mm Barrel)",
+      "module": "psu_12v_mcu_8a",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 13.1,
+      "sourcing": "DigiKey / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Direct plug-in DC wall supply for 100% 3DP Core-only ESP32-P4 base_shell rear DC-099 jack (<6A peak)"
+    },
+    {
+      "part_id": "MCU-001",
+      "name": "Waveshare ESP32-P4-NANO-WIFI6-DB",
+      "module": "head_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 18.0,
+      "sourcing": "Waveshare / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Mounts on mcu_tray_nano (or pi_p4/universal) in shared head_rear"
+    },
+    {
+      "part_id": "MCU-002",
+      "name": "Enclosed 3W 4-Ohm 40x28 mm Cavity Speaker",
+      "module": "head_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 2.5,
+      "sourcing": "Waveshare / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Top-of-head speaker in shared head_rear"
+    },
+    {
+      "part_id": "MCU-003",
+      "name": "2.4/5 GHz FPC Wi-Fi Antenna",
+      "module": "head_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 2.0,
+      "sourcing": "Waveshare / The Pi Hut / Pimoroni",
+      "notes": "Wireless antenna"
+    },
+    {
+      "part_id": "MCU-004",
+      "name": "Waveshare 4.3-inch DSI Capacitive Touch LCD",
+      "module": "head_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 27.9,
+      "sourcing": "Waveshare / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Mounts in cotbot-mcu-core/3d-print/head_front.3mf w/ 4x lcd_clip"
+    },
+    {
+      "part_id": "MCU-005",
+      "name": "Arducam 5MP OV5647 VCM Autofocus CSI Camera",
+      "module": "head_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 20.5,
+      "sourcing": "Arducam / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Protected by magnetic N52 camera_shutter"
+    },
+    {
+      "part_id": "MCU-006",
+      "name": "CSI FFC Ribbon Cable",
+      "module": "head_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 2.9,
+      "sourcing": "Arducam / The Pi Hut / Pimoroni",
+      "notes": "Camera ribbon"
+    },
+    {
+      "part_id": "MCU-007",
+      "name": "VL53L5CX 8x8 Multizone ToF Imager Breakout",
+      "module": "head_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 20.5,
+      "sourcing": "SparkFun / The Pi Hut / Pimoroni",
+      "notes": "Drop-in pegs clamped by sensor_bar"
+    },
+    {
+      "part_id": "MCU-008",
+      "name": "HLK-LD2420 24 GHz Human Motion Radar",
+      "module": "head_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 2.9,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Drop-in pegs clamped by sensor_bar"
+    },
+    {
+      "part_id": "MCU-009",
+      "name": "INMP441 Circular I2S MEMS Microphone",
+      "module": "head_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 2.0,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Left + Right chin stereo mics w/ mic_clamp"
+    },
+    {
+      "part_id": "MCU-010",
+      "name": "Adafruit BNO085 9-DOF Fused IMU Breakout",
+      "module": "head_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 23.8,
+      "sourcing": "Adafruit / DigiKey / The Pi Hut / Pimoroni",
+      "notes": "Mounts in shared common/head_rear.3mf floor bay"
+    },
+    {
+      "part_id": "MCU-011",
+      "name": "TXS0102 2-Ch Bidirectional Level Shifter",
+      "module": "head_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 1.25,
+      "sourcing": "Amazon UK / DigiKey / The Pi Hut / Pimoroni",
+      "notes": "Servo UART interface"
+    },
+    {
+      "part_id": "MCU-012",
+      "name": "mcu-mod Head PETG-HS Filament Allowance",
+      "module": "head_mcu",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 2.0,
+      "sourcing": "Overture / eSUN / The Pi Hut / Pimoroni",
+      "notes": "Support-free Z=0 cotbot-mcu-core head prints"
+    },
+    {
+      "part_id": "M3D-001",
+      "name": "Waveshare Industrial USB 3.2 Gen1 Hub (2-IN 4-OUT)",
+      "module": "base_core_3dp_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 23.0,
+      "sourcing": "Waveshare / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Monolithic 3DP base USB backbone"
+    },
+    {
+      "part_id": "M3D-002",
+      "name": "Waveshare ST3215-HS Serial Bus Servo",
+      "module": "base_core_3dp_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 22.5,
+      "sourcing": "Waveshare / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Pan & tilt actuators"
+    },
+    {
+      "part_id": "M3D-003",
+      "name": "SmartElex / Waveshare Serial Bus Servo Driver Board",
+      "module": "base_core_3dp_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 6.6,
+      "sourcing": "Waveshare / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Set 2x3 jumper to MCU-UART mode"
+    },
+    {
+      "part_id": "M3D-004",
+      "name": "LTC3780 14A Auto Buck-Boost Regulator",
+      "module": "base_core_3dp_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 13.9,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Pre-adjust to 12.0 V before connecting servos"
+    },
+    {
+      "part_id": "M3D-005",
+      "name": "5V 5A Step-Down DC-DC Buck Converter",
+      "module": "base_core_3dp_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 2.9,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Powers ESP32-P4-NANO + 4.3-in LCD + sensors"
+    },
+    {
+      "part_id": "M3D-006",
+      "name": "15SQ045 15A/45V Axial Schottky Diode",
+      "module": "base_core_3dp_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 0.5,
+      "sourcing": "DigiKey / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Protects monolithic base_shell against reverse-polarity input"
+    },
+    {
+      "part_id": "M3D-007",
+      "name": "USB Type-A Female Breakout Board",
+      "module": "base_core_3dp_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 4.3,
+      "sourcing": "SparkFun / DigiKey / The Pi Hut / Pimoroni",
+      "notes": "Mounts inside adaptor_base / adaptor_lid"
+    },
+    {
+      "part_id": "M3D-008",
+      "name": "USB Type-A 4-Pin Male DIY Solder Plug",
+      "module": "base_core_3dp_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 1.0,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Blocks VBUS back-feed on Hub USB1/USB2"
+    },
+    {
+      "part_id": "M3D-009",
+      "name": "1N5822 3A/40V Axial Schottky Diode",
+      "module": "base_core_3dp_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 0.2,
+      "sourcing": "DigiKey / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Fits inside adaptor wiring corridor"
+    },
+    {
+      "part_id": "M3D-010",
+      "name": "USB 3.0 Type-A M-F Extension Cable (0.5 m)",
+      "module": "base_core_3dp_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 5.7,
+      "sourcing": "Amazon UK / Flipkart",
+      "notes": "Connects to Waveshare Hub IN1"
+    },
+    {
+      "part_id": "M3D-011",
+      "name": "Short Flexible Internal USB Cables (0.5-0.75 m)",
+      "module": "base_core_3dp_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 3.3,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Low torsional drag through Ø22.4 mm neck bore"
+    },
+    {
+      "part_id": "M3D-012",
+      "name": "DC-099 Metal M8 Panel Barrel Jack (5.5x2.1 mm 10A)",
+      "module": "base_core_3dp_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 1.0,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Accepts 12V 6-8A barrel DC adapter directly"
+    },
+    {
+      "part_id": "M3D-013",
+      "name": "KCD4-203 6-Pin DPDT Rocker Switch (SW1)",
+      "module": "base_core_3dp_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 1.25,
+      "sourcing": "Amazon UK / DigiKey / The Pi Hut / Pimoroni",
+      "notes": "Master power switch for monolithic 3DP base"
+    },
+    {
+      "part_id": "M3D-014",
+      "name": "Hookup Wire + Heat-Shrink + 6.3 mm Spade Kit",
+      "module": "base_core_3dp_mcu",
+      "category": "electronic",
+      "currency": "GBP",
+      "unit_price": 6.6,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Internal power & signal harness"
+    },
+    {
+      "part_id": "M3D-015",
+      "name": "6808-2RS Thin-Section Ball Bearing",
+      "module": "base_core_3dp_mcu",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 4.1,
+      "sourcing": "Amazon UK / VXB / IndiaMART",
+      "notes": "Pan housing & neck_yoke teardrop seats"
+    },
+    {
+      "part_id": "M3D-016",
+      "name": "M3 Brass Heat-Set Insert Pack (180-200 pcs)",
+      "module": "base_core_3dp_mcu",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 8.2,
+      "sourcing": "CNC Kitchen / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Covers base_shell + yoke + head_rear + head_front"
+    },
+    {
+      "part_id": "M3D-017",
+      "name": "M2 Brass Heat-Set Insert Pack (50 pcs)",
+      "module": "base_core_3dp_mcu",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 5.7,
+      "sourcing": "CNC Kitchen / Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Trays + IMU + head clips"
+    },
+    {
+      "part_id": "M3D-018",
+      "name": "Monolithic 3DP Core M5/M3/M2 Fastener Captive-Nut & Magnet Kit",
+      "module": "base_core_3dp_mcu",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 15.6,
+      "sourcing": "Amazon UK / RS Components UK / The Pi Hut / Pimoroni",
+      "notes": "Zero laser-cut panels required (100% 3DP base + top + cover)"
+    },
+    {
+      "part_id": "M3D-019",
+      "name": "Self-Adhesive Rubber Feet (12 mm diameter)",
+      "module": "base_core_3dp_mcu",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 0.1,
+      "sourcing": "Amazon UK / The Pi Hut / Pimoroni",
+      "notes": "Desk anti-slip pads"
+    },
+    {
+      "part_id": "M3D-020",
+      "name": "PETG-HS 1.75 mm Filament Spool (100% 3DP Base + Yoke + Head)",
+      "module": "base_core_3dp_mcu",
+      "category": "mechanical",
+      "currency": "GBP",
+      "unit_price": 18.0,
+      "sourcing": "Overture / eSUN / The Pi Hut / Pimoroni",
+      "notes": "Zero laser cutting required (23 self-contained .3mf + 18 shared common .3mf)"
+    }
+  ]
+}

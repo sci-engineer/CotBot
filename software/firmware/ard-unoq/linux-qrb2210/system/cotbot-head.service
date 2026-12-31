@@ -1,0 +1,17 @@
+[Unit]
+Description=CotBot ard-mod Head Unified Streaming & Control Daemon
+After=network-online.target avahi-daemon.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=cotbot
+Group=cotbot
+WorkingDirectory=/opt/cotbot/firmware/ard-unoq/linux-qrb2210
+Environment=PYTHONPATH=/opt/cotbot/firmware/ard-unoq/linux-qrb2210:/opt/cotbot/firmware/protocol
+ExecStart=/usr/bin/python3 -m cotbot_ard_head --host 0.0.0.0 --port 8080 --variant ard-mod --storage-dir /var/lib/cotbot/storage
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

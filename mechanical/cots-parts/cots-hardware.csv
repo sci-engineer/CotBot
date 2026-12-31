@@ -1,0 +1,33 @@
+Subsystem,Part Name,Exact Spec / Dimensions,Qty,Notes
+Core Hybrid,6808-2RS Thin-Section Bearing,40 x 52 x 7 mm rubber-sealed,4,2 pan (Ø52.35 seat) + 2 tilt (Ø52.28 teardrop)
+Core Hybrid,N52 Disc Magnet,Ø5.0 x 2.0 mm neodymium,4-8,4 mcu-mod / 8 ard-mod magnetic camera shutters
+Core Hybrid,M3 Brass Heat-Set Insert (Std),M3 x 5.0 x 5.0 mm OD (GENERIC),51-55,Head front + rear wall (6) + yoke + trays (0 in hybrid plinths)
+Core Hybrid,M3 Brass Heat-Set Insert (Short),M3 x 4.0 x 5.0 mm OD (GENERIC),8,tilt_hub_left (4) + tilt_wheel (4)
+Core Hybrid,M2 Brass Heat-Set Insert,M2 x 4.0 x 3.5 mm OD (GENERIC),18-21,Driver tray + USB adaptors + IMU + MCU
+Core Hybrid,DIN 934 M5 Steel Hex Nut,8.0 mm AF x 4.0 mm H,12-44,6 per hybrid tier + 8 in plinth_mobility top
+Core Hybrid,DIN 934 M3 Steel Hex Nut,5.5 mm AF x 2.4 mm H,39-119,Hybrid cheeks/Pan Cartridge + 6-14 in head_rear side walls
+Core Hybrid,DIN 934 M2 Steel Hex Nut,4.0 mm AF x 1.6 mm H,2-10,2 neck_yoke bearing crown covers + opt. Pmod headers
+Core Hybrid,ST3215-HS Serial Bus Servo,45.2 x 24.7 x 35.0 mm 20 kg-cm 106 RPM,2,Pan (ID 1) and Tilt (ID 2)
+AM-ARM200 (per arm),Feetech STS3095 Bus Servo,65 x 30 x 48 mm 95 kg-cm 12V,3,J1 Pan + J2 Shoulder Lift + J3 Elbow Flex
+AM-ARM200 (per arm),Feetech STS3215 Bus Servo,45.2 x 24.7 x 35 mm 30 kg-cm 12V,4,J4 Wrist Flex + J5 Yaw + J6 Roll + J7 Gripper
+Mobility + Scissor + Towers,European 2020 Al Extrusion,20 x 20 mm (6 mm slot Ø4.2 core) x 1000 mm,5,Cut 4x380 (scissor) + 4x180 (180mm battery bay pillars) + 6x60 (sensor mezzanine) + 8x205 (mobile towers) = 4240 mm! (Tabletop: 8x205 mm)
+Mobility + Scissor,European 2040 Al Extrusion,20 x 40 mm (6 mm slot 2xØ4.2 core) x 1000 mm,2,Cut 1x310 mm (scissor crossbeam) + 8x125 mm (45-deg paired caster risers for 180 mm bay) = 1310 mm
+Mobility Base,2020 Die-Cast 90-deg Corner Gusset,20 x 20 x 17 mm cast aluminum,8,Outboard on chassis_long_rib (Y=+-95) w/ 16x M5x12 bolts
+Mobility Base,Sliding 2020/2040 M5 T-Nuts,European 20-series 6 mm slot M5,52,40 scissor rails + 4 crossbeam nut + 8 corner pillar bulkheads
+Mobility Base,6"-6.5" (Ø165 mm) 24V (or 36V) 250-350W BLDC Hub Motor Wheel,Ø165 x 48 mm airless tyre w/ Ø16 mm D-flat (14 mm) single shaft & Hall sensors,2,Option 1 Primary Diff-Drive left & right rocker pods (clamped in 2x 5.0 mm stacked metal hub_axle_clamp.dxf; swappable Option 2: 2x/4x NEMA 23 + TB6600 + 3.125:1 gears!)
+Mobility Base,BLDC Hall Hub Motor Driver (ZS-X11H 6-60V / JYQD 12-36V),2x single-channel 6-60V 16A (400W) Hall BLDC drivers w/ VR PWM + ZF reverse + EL + SC pulse (opt. quiet-FOC: ODESC / MKS XDrive / Dual VESC / Hoverboard FOC / ZLAC8015D),2,Option 1 Primary worldwide COTS drive on swappable mob_tray_drv_zsx11h.3mf (or mob_tray_drv_tb6600_dual / foc_universal) w/ MCU PID & zero-speed reverse interlock
+Mobility Base,Mobility Control MCU + CAN-FD + INA226 + Base BNO085 IMU,STM32 Nucleo-G474RE / Nucleo-G431RB + TJA1051T/3 CAN-FD + INA226 0-36V/50A shunt monitor + SmartElex/Adafruit BNO085 9-DOF Base IMU (I2C 0x4A; alt MCU: Arduino UNO R4 WiFi w/ CAN 2.0B + Qwiic Wire1),1,BNO085 mounts on deterministic Bay 1 (0 -170 52 mm) via mob_tray_imu_bno085.3mf (swappable mob_tray_imu_universal); MCU mounts on mob_tray_mcu_nucleo_g4 / uno_r4 / universal; shared I2C3 / Qwiic Wire1
+Mobility Base,Front & Rear VL53L5CX 8x8 Cliff / Obstacle ToF Imager + Qwiic Cable,SmartElex/SparkFun VL53L5CX 8x8 I2C ToF (25.4x25.4 mm 45x45 deg) + 250-300 mm Qwiic JST-SH cable + LPn wire (0x30/0x31 via PC4/PC5 or $3 TCA9548A 0x70 on UNO R4),2,Standard included MOB-013 on 2x 0.00 g-sup mob_cliff_tof_mount.3mf (35 deg down on angle-agnostic 46x32.5 mm front/rear bulkhead windows; sweeps floor 11.3-86.5 cm beyond +-240 bumpers; 4x M3x16 + 8x M3x10 nylocs)
+Mobility Base,Mobility 24V Protection + 9-36V->5V 5A Buck + Power Split Harness Kit,Wide-input 9-36V->5.0V/5A buck (protects MCU from 29.2V 8S charge!) + XH-M609 12-36V LVC (21.6V cutoff) + 24V 80A JD2912 electromechanical DC E-Stop relay w/ 12 AWG socket + 1N5408 flyback + 1.5KE33CA 33V TVS + 4-Way ATO/ATC LED blade fuse block (15A/15A/10A/5A) + 5A/2A inline logic/fan fuses + XT90/XT60/WAGO 221-615 split harness,1,Mounts in Bay 4R 2-tier rib-rack corridor (Lower mob_tray_power_ina226 on deck + Upper gusseted L-shelf mob_tray_power_upper_protect_fuse bolted directly to 5mm Al rib via 5x M3x12 — zero standoffs & +69 mm clear of casters; NEVER AC TRIAC SSR-40DA!)
+Mobility Base,Ø75 mm Heavy-Duty Swivel Caster,Ø75 x 26 mm H=95 mm 56x56 plate (45x45 M6),4,Bolted to caster_mount_plate.dxf + 45-deg 2040 risers
+Mobility Base,ISO 10243 Blue Compression Die Spring,Ø20 OD x Ø10 ID x 50 mm free length,2,Compliant rocker suspension (+8 mm droop / -6 mm bump)
+Mobility Base,608-2RS Ball Bearing,8 x 22 x 7 mm rubber-sealed,4,Rocker swing-arm double-shear pivots (2/side; internal hub bearings eliminate outrigger caps)
+Scissor Lift,NEMA 23 2.2 N-m Stepper Motor + TB6600 Driver,57.2 x 57.2 x 76 mm Ø8 mm D-shaft 2.8-3.0 A + TB6600 4A microstep driver,1,Drives 2.5:1 (16T:40T m=1.5 13 mm) PETG-HS spur gears -> TR12x2 (bed->kitchen ~12 s)
+Scissor Lift,TR12x2 Self-Locking Leadscrew + Brass Nut,Ø12 mm 2 mm pitch x 300 mm L + M12 collar,1,Single-start λ=3.31 deg unconditionally self-locking
+Scissor Lift,KW12 / SS-5GL2 Roller-Lever Micro Limit Switch,20 x 6.4 x 10.2 mm SPDT roller-lever (NC-wired horizontal) + 4x M2x12 + 4x M3x12,2,Mounts on 2x lift_limit_switch_bracket.3mf @ X=-125 Z=340.3..346.7 (Y=-171.2 bed 0 mm & Y=-4.5 upper 361.3 mm on solid lower 2040 land) w/ wires dropping through (-102 -162) & (-148 +18) grommets to Bay 2L MCU
+Scissor Lift,51101 Axial Thrust Ball Bearing,12 x 26 x 9 mm,2,Twin axial thrust bearings flanking rear thrust block
+Scissor Lift,KP001 Pillow Block Bearing,Ø12 mm bore 56 mm M6 mount pitch,2,Front pillow block + rear thrust block
+Scissor Lift,6000-2RS Ball Bearing (Guide Roller),10 x 26 x 8 mm rubber-sealed,4,Lower (2) + Upper (2) scissor guide-plate track rollers
+Scissor Lift,Ø10 mm 1045 Hardened Steel Shafts,5x364 mm + 4x36 mm + 2x42 mm stub pins,11,Double-X trusses (+ 26x Ø10 lock collars + 8x Ø10x18x1.1 bronze thrust washers)
+Arm Pedestal Towers,2020 Extrusion Tower End-Bolts (M5 x 16),DIN 912 M5 x 16 mm SHCS (or M5 self-tapping / M4 thru-rod),16,Bolts 8x 2020 tower columns top & bottom (205 mm mobile; 100/140 mm tabletop)
+Cable Routing,Flexible Spiral Cable Wrap / PET Sleeve,Ø12-16 mm x 1.2 m,1,Pinch-free rear signal umbilical behind Y=+165 scissor pivot

@@ -1,0 +1,50 @@
+# ros_gz_bridge parameter_bridge YAML mapping Gazebo Sim topics <-> ROS 2 topics
+# Topics without an active sensor in a given config (e.g. LiDAR on tabletop) remain harmlessly idle.
+
+- ros_topic_name: "/clock"
+  gz_topic_name: "/clock"
+  ros_type_name: "rosgraph_msgs/msg/Clock"
+  gz_type_name: "gz.msgs.Clock"
+  direction: GZ_TO_ROS
+
+- ros_topic_name: "/cotbot/scan"
+  gz_topic_name: "/cotbot/scan"
+  ros_type_name: "sensor_msgs/msg/LaserScan"
+  gz_type_name: "gz.msgs.LaserScan"
+  direction: GZ_TO_ROS
+
+- ros_topic_name: "/cotbot/head/cam0/image_raw"
+  gz_topic_name: "/cotbot/head/cam0/image_raw"
+  ros_type_name: "sensor_msgs/msg/Image"
+  gz_type_name: "gz.msgs.Image"
+  direction: GZ_TO_ROS
+
+- ros_topic_name: "/cotbot/head/cam0/camera_info"
+  gz_topic_name: "/cotbot/head/cam0/camera_info"
+  ros_type_name: "sensor_msgs/msg/CameraInfo"
+  gz_type_name: "gz.msgs.CameraInfo"
+  direction: GZ_TO_ROS
+
+- ros_topic_name: "/cotbot/head/cam1/image_raw"
+  gz_topic_name: "/cotbot/head/cam1/image_raw"
+  ros_type_name: "sensor_msgs/msg/Image"
+  gz_type_name: "gz.msgs.Image"
+  direction: GZ_TO_ROS
+
+- ros_topic_name: "/cotbot/head/cam1/camera_info"
+  gz_topic_name: "/cotbot/head/cam1/camera_info"
+  ros_type_name: "sensor_msgs/msg/CameraInfo"
+  gz_type_name: "gz.msgs.CameraInfo"
+  direction: GZ_TO_ROS
+
+- ros_topic_name: "/cotbot/head/tof/depth"
+  gz_topic_name: "/cotbot/head/tof/depth"
+  ros_type_name: "sensor_msgs/msg/Image"
+  gz_type_name: "gz.msgs.Image"
+  direction: GZ_TO_ROS
+
+- ros_topic_name: "/cotbot/head/imu"
+  gz_topic_name: "/cotbot/head/imu"
+  ros_type_name: "sensor_msgs/msg/Imu"
+  gz_type_name: "gz.msgs.IMU"
+  direction: GZ_TO_ROS

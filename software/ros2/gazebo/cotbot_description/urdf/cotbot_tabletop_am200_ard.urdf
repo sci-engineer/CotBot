@@ -1,0 +1,745 @@
+<?xml version="1.0"?>
+
+<!--
+robot: cotbot_tabletop_am200_ard (CotBot v02.00 Single-Plate 600x330 Tabletop + Dual AM-ARM200 + ard-mod, 16-DOF)
+  author: Mandeep Singh Bhatia (Founder, sci.engineer) | license: Apache-2.0
+  units: m, kg, rad | frames: REP-103 (+X forward, +Y left, +Z up)
+  dimensions from: build123d/dual-arm-robot/tabletop_am200.py, am200_params.py
+  arms: 2x AM-ARM200 (6+1 DOF each) mounted at X=+0.066, Y=+-0.215, Z=0.128 m (+105 mm bolted towers)
+-->
+
+<robot name="cotbot_tabletop_am200_ard">
+
+  <material name="cotbot_shell_white"><color rgba="0.90 0.91 0.93 1.0"/></material>
+  <material name="cotbot_birch_panel"><color rgba="0.80 0.68 0.52 1.0"/></material>
+  <material name="cotbot_dark_grey"><color rgba="0.18 0.20 0.24 1.0"/></material>
+  <material name="cotbot_alu"><color rgba="0.75 0.78 0.82 1.0"/></material>
+  <material name="cotbot_steel"><color rgba="0.30 0.34 0.40 1.0"/></material>
+  <material name="cotbot_accent_orange"><color rgba="0.86 0.36 0.18 1.0"/></material>
+  <material name="cotbot_screen_blue"><color rgba="0.06 0.12 0.22 1.0"/></material>
+  <material name="cotbot_tire_grey"><color rgba="0.20 0.22 0.25 1.0"/></material>
+  <material name="cotbot_estop_red"><color rgba="0.85 0.12 0.12 1.0"/></material>
+  <material name="cotbot_arm_teal"><color rgba="0.14 0.54 0.62 1.0"/></material>
+
+  <link name="base_footprint"/>
+
+  <link name="torso_tabletop_link">
+    <inertial>
+      <origin xyz="0.01000 0.00000 0.11000" rpy="0 0 0"/>
+      <mass value="8.2000"/>
+      <inertia ixx="0.306276" ixy="0" ixz="0" iyy="0.134691" iyz="0" izz="0.320415"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.01000 0.00000 0.02050" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.33000 0.60000 0.00500"/></geometry>
+      <material name="cotbot_alu"/>
+    </visual>
+    <visual>
+      <origin xyz="0.00000 0.00000 0.04500" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.24700 0.24000 0.04400"/></geometry>
+      <material name="cotbot_dark_grey"/>
+    </visual>
+    <visual>
+      <origin xyz="0.00000 0.00000 0.10600" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.22000 0.24000 0.07800"/></geometry>
+      <material name="cotbot_birch_panel"/>
+    </visual>
+    <visual>
+      <origin xyz="0.00000 0.00000 0.17200" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.22000 0.24000 0.05400"/></geometry>
+      <material name="cotbot_dark_grey"/>
+    </visual>
+    <visual>
+      <origin xyz="0.00000 0.00000 0.24800" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.22000 0.24000 0.09800"/></geometry>
+      <material name="cotbot_shell_white"/>
+    </visual>
+    <visual>
+      <origin xyz="0.05500 0.21500 0.07550" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.19000 0.17600 0.10500"/></geometry>
+      <material name="cotbot_alu"/>
+    </visual>
+    <visual>
+      <origin xyz="0.05500 -0.21500 0.07550" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.19000 0.17600 0.10500"/></geometry>
+      <material name="cotbot_alu"/>
+    </visual>
+    <collision>
+      <origin xyz="0.01000 0.00000 0.01200" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.33000 0.60000 0.02300"/></geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.00000 0.00000 0.16000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.24700 0.24000 0.27400"/></geometry>
+    </collision>
+  </link>
+
+  <link name="left_arm_base_link">
+    <inertial>
+      <origin xyz="-0.00900 0.00000 0.03100" rpy="0 0 0"/>
+      <mass value="0.3400"/>
+      <inertia ixx="0.000559" ixy="0" ixz="0" iyy="0.000648" iyz="0" izz="0.000989"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.00900 0.00000 0.03100" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.13800 0.12600 0.06200"/></geometry>
+      <material name="cotbot_alu"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.00900 0.00000 0.03100" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.14000 0.12800 0.06200"/></geometry>
+    </collision>
+  </link>
+
+  <link name="left_shoulder_link">
+    <inertial>
+      <origin xyz="0.01500 0.00000 0.03600" rpy="0 0 0"/>
+      <mass value="0.3800"/>
+      <inertia ixx="0.000357" ixy="0" ixz="0" iyy="0.000357" iyz="0" izz="0.000385"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.01500 0.00000 0.03600" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.07800 0.07800 0.07200"/></geometry>
+      <material name="cotbot_dark_grey"/>
+    </visual>
+    <collision>
+      <origin xyz="0.01500 0.00000 0.03600" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.08000 0.08000 0.07200"/></geometry>
+    </collision>
+  </link>
+
+  <link name="left_upper_arm_link">
+    <inertial>
+      <origin xyz="0.02100 0.00000 0.06400" rpy="0 0 0"/>
+      <mass value="0.3600"/>
+      <inertia ixx="0.000859" ixy="0" ixz="0" iyy="0.000815" iyz="0" izz="0.000233"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.02100 0.00000 0.06400" rpy="0.00000 0.30900 0.00000"/>
+      <geometry><box size="0.04400 0.06600 0.15500"/></geometry>
+      <material name="cotbot_dark_grey"/>
+    </visual>
+    <collision>
+      <origin xyz="0.02100 0.00000 0.06400" rpy="0.00000 0.30900 0.00000"/>
+      <geometry><box size="0.04600 0.06800 0.15500"/></geometry>
+    </collision>
+  </link>
+
+  <link name="left_lower_arm_link">
+    <inertial>
+      <origin xyz="0.09900 0.00000 -0.00200" rpy="0 0 0"/>
+      <mass value="0.2800"/>
+      <inertia ixx="0.000108" ixy="0" ixz="0" iyy="0.001124" iyz="0" izz="0.001142"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.09900 0.00000 -0.00200" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.21500 0.05000 0.04200"/></geometry>
+      <material name="cotbot_dark_grey"/>
+    </visual>
+    <collision>
+      <origin xyz="0.09900 0.00000 -0.00200" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.21500 0.05200 0.04400"/></geometry>
+    </collision>
+  </link>
+
+  <link name="left_wrist_pitch_link">
+    <inertial>
+      <origin xyz="0.01400 0.00000 0.00000" rpy="0 0 0"/>
+      <mass value="0.1400"/>
+      <inertia ixx="0.000040" ixy="0" ixz="0" iyy="0.000038" iyz="0" izz="0.000047"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.01400 0.00000 0.00000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.04400 0.04600 0.03400"/></geometry>
+      <material name="cotbot_arm_teal"/>
+    </visual>
+    <collision>
+      <origin xyz="0.01400 0.00000 0.00000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.04600 0.04800 0.03600"/></geometry>
+    </collision>
+  </link>
+
+  <link name="left_wrist_yaw_link">
+    <inertial>
+      <origin xyz="0.03000 0.00000 -0.01000" rpy="0 0 0"/>
+      <mass value="0.1800"/>
+      <inertia ixx="0.000074" ixy="0" ixz="0" iyy="0.000116" iyz="0" izz="0.000096"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.03000 0.00000 -0.01000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.06800 0.04200 0.05400"/></geometry>
+      <material name="cotbot_arm_teal"/>
+    </visual>
+    <collision>
+      <origin xyz="0.03000 0.00000 -0.01000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.07000 0.04400 0.05600"/></geometry>
+    </collision>
+  </link>
+
+  <link name="left_gripper_link">
+    <inertial>
+      <origin xyz="0.04200 0.00000 0.00000" rpy="0 0 0"/>
+      <mass value="0.1600"/>
+      <inertia ixx="0.000057" ixy="0" ixz="0" iyy="0.000164" iyz="0" izz="0.000159"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.02200 0.00000 0.00000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.04400 0.04200 0.04400"/></geometry>
+      <material name="cotbot_dark_grey"/>
+    </visual>
+    <visual>
+      <origin xyz="0.07000 0.00000 -0.00800" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.06000 0.02400 0.01200"/></geometry>
+      <material name="cotbot_alu"/>
+    </visual>
+    <collision>
+      <origin xyz="0.04800 0.00000 0.00000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.10000 0.04400 0.04600"/></geometry>
+    </collision>
+  </link>
+
+  <link name="left_moving_jaw_link">
+    <inertial>
+      <origin xyz="0.03600 0.00000 -0.01000" rpy="0 0 0"/>
+      <mass value="0.0600"/>
+      <inertia ixx="0.000004" ixy="0" ixz="0" iyy="0.000027" iyz="0" izz="0.000029"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.03600 0.00000 -0.01000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.07200 0.02400 0.01400"/></geometry>
+      <material name="cotbot_alu"/>
+    </visual>
+    <collision>
+      <origin xyz="0.03600 0.00000 -0.01000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.07200 0.02400 0.01600"/></geometry>
+    </collision>
+  </link>
+
+  <link name="left_tcp_link"/>
+
+  <link name="right_arm_base_link">
+    <inertial>
+      <origin xyz="-0.00900 0.00000 0.03100" rpy="0 0 0"/>
+      <mass value="0.3400"/>
+      <inertia ixx="0.000559" ixy="0" ixz="0" iyy="0.000648" iyz="0" izz="0.000989"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.00900 0.00000 0.03100" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.13800 0.12600 0.06200"/></geometry>
+      <material name="cotbot_alu"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.00900 0.00000 0.03100" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.14000 0.12800 0.06200"/></geometry>
+    </collision>
+  </link>
+
+  <link name="right_shoulder_link">
+    <inertial>
+      <origin xyz="0.01500 0.00000 0.03600" rpy="0 0 0"/>
+      <mass value="0.3800"/>
+      <inertia ixx="0.000357" ixy="0" ixz="0" iyy="0.000357" iyz="0" izz="0.000385"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.01500 0.00000 0.03600" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.07800 0.07800 0.07200"/></geometry>
+      <material name="cotbot_dark_grey"/>
+    </visual>
+    <collision>
+      <origin xyz="0.01500 0.00000 0.03600" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.08000 0.08000 0.07200"/></geometry>
+    </collision>
+  </link>
+
+  <link name="right_upper_arm_link">
+    <inertial>
+      <origin xyz="0.02100 0.00000 0.06400" rpy="0 0 0"/>
+      <mass value="0.3600"/>
+      <inertia ixx="0.000859" ixy="0" ixz="0" iyy="0.000815" iyz="0" izz="0.000233"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.02100 0.00000 0.06400" rpy="0.00000 0.30900 0.00000"/>
+      <geometry><box size="0.04400 0.06600 0.15500"/></geometry>
+      <material name="cotbot_dark_grey"/>
+    </visual>
+    <collision>
+      <origin xyz="0.02100 0.00000 0.06400" rpy="0.00000 0.30900 0.00000"/>
+      <geometry><box size="0.04600 0.06800 0.15500"/></geometry>
+    </collision>
+  </link>
+
+  <link name="right_lower_arm_link">
+    <inertial>
+      <origin xyz="0.09900 0.00000 -0.00200" rpy="0 0 0"/>
+      <mass value="0.2800"/>
+      <inertia ixx="0.000108" ixy="0" ixz="0" iyy="0.001124" iyz="0" izz="0.001142"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.09900 0.00000 -0.00200" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.21500 0.05000 0.04200"/></geometry>
+      <material name="cotbot_dark_grey"/>
+    </visual>
+    <collision>
+      <origin xyz="0.09900 0.00000 -0.00200" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.21500 0.05200 0.04400"/></geometry>
+    </collision>
+  </link>
+
+  <link name="right_wrist_pitch_link">
+    <inertial>
+      <origin xyz="0.01400 0.00000 0.00000" rpy="0 0 0"/>
+      <mass value="0.1400"/>
+      <inertia ixx="0.000040" ixy="0" ixz="0" iyy="0.000038" iyz="0" izz="0.000047"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.01400 0.00000 0.00000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.04400 0.04600 0.03400"/></geometry>
+      <material name="cotbot_arm_teal"/>
+    </visual>
+    <collision>
+      <origin xyz="0.01400 0.00000 0.00000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.04600 0.04800 0.03600"/></geometry>
+    </collision>
+  </link>
+
+  <link name="right_wrist_yaw_link">
+    <inertial>
+      <origin xyz="0.03000 0.00000 -0.01000" rpy="0 0 0"/>
+      <mass value="0.1800"/>
+      <inertia ixx="0.000074" ixy="0" ixz="0" iyy="0.000116" iyz="0" izz="0.000096"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.03000 0.00000 -0.01000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.06800 0.04200 0.05400"/></geometry>
+      <material name="cotbot_arm_teal"/>
+    </visual>
+    <collision>
+      <origin xyz="0.03000 0.00000 -0.01000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.07000 0.04400 0.05600"/></geometry>
+    </collision>
+  </link>
+
+  <link name="right_gripper_link">
+    <inertial>
+      <origin xyz="0.04200 0.00000 0.00000" rpy="0 0 0"/>
+      <mass value="0.1600"/>
+      <inertia ixx="0.000057" ixy="0" ixz="0" iyy="0.000164" iyz="0" izz="0.000159"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.02200 0.00000 0.00000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.04400 0.04200 0.04400"/></geometry>
+      <material name="cotbot_dark_grey"/>
+    </visual>
+    <visual>
+      <origin xyz="0.07000 0.00000 -0.00800" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.06000 0.02400 0.01200"/></geometry>
+      <material name="cotbot_alu"/>
+    </visual>
+    <collision>
+      <origin xyz="0.04800 0.00000 0.00000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.10000 0.04400 0.04600"/></geometry>
+    </collision>
+  </link>
+
+  <link name="right_moving_jaw_link">
+    <inertial>
+      <origin xyz="0.03600 0.00000 -0.01000" rpy="0 0 0"/>
+      <mass value="0.0600"/>
+      <inertia ixx="0.000004" ixy="0" ixz="0" iyy="0.000027" iyz="0" izz="0.000029"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.03600 0.00000 -0.01000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.07200 0.02400 0.01400"/></geometry>
+      <material name="cotbot_alu"/>
+    </visual>
+    <collision>
+      <origin xyz="0.03600 0.00000 -0.01000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.07200 0.02400 0.01600"/></geometry>
+    </collision>
+  </link>
+
+  <link name="right_tcp_link"/>
+
+  <link name="neck_yoke_link">
+    <inertial>
+      <origin xyz="0.00000 0.00000 0.06200" rpy="0 0 0"/>
+      <mass value="0.6800"/>
+      <inertia ixx="0.004903" ixy="0" ixz="0" iyy="0.001820" iyz="0" izz="0.004001"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.00000 0.00000 0.01200" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.09000 0.24300 0.02400"/></geometry>
+      <material name="cotbot_dark_grey"/>
+    </visual>
+    <visual>
+      <origin xyz="0.00000 0.10300 0.08200" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.09000 0.04400 0.14000"/></geometry>
+      <material name="cotbot_dark_grey"/>
+    </visual>
+    <visual>
+      <origin xyz="0.00000 -0.10300 0.08200" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.09000 0.04400 0.14000"/></geometry>
+      <material name="cotbot_dark_grey"/>
+    </visual>
+    <collision>
+      <origin xyz="0.00000 0.00000 0.07700" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.09200 0.25000 0.15400"/></geometry>
+    </collision>
+  </link>
+
+  <link name="ard_head_link">
+    <inertial>
+      <origin xyz="-0.00500 0.00000 0.01000" rpy="0 0 0"/>
+      <mass value="0.9200"/>
+      <inertia ixx="0.003228" ixy="0" ixz="0" iyy="0.002432" iyz="0" izz="0.002209"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.00000 0.00000 0.01000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.09600 0.14000 0.15000"/></geometry>
+      <material name="cotbot_shell_white"/>
+    </visual>
+    <visual>
+      <origin xyz="0.04850 0.00000 0.00600" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.00200 0.11100 0.06300"/></geometry>
+      <material name="cotbot_screen_blue"/>
+    </visual>
+    <visual>
+      <origin xyz="0.04920 0.04850 0.06650" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.00240 0.02600 0.02100"/></geometry>
+      <material name="cotbot_accent_orange"/>
+    </visual>
+    <visual>
+      <origin xyz="0.04920 -0.04850 0.06650" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.00240 0.02600 0.02100"/></geometry>
+      <material name="cotbot_accent_orange"/>
+    </visual>
+    <collision>
+      <origin xyz="0.00000 0.00000 0.01000" rpy="0.00000 0.00000 0.00000"/>
+      <geometry><box size="0.09800 0.14200 0.15200"/></geometry>
+    </collision>
+  </link>
+
+  <link name="head_tof_link"/>
+
+  <link name="head_imu_link"/>
+
+  <link name="head_cam_left_link"/>
+
+  <link name="head_cam_right_link"/>
+
+  <link name="head_cam_left_optical_frame"/>
+
+  <link name="head_cam_right_optical_frame"/>
+
+  <link name="head_tof_optical_frame"/>
+
+  <joint name="base_footprint_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="torso_tabletop_link"/>
+    <origin xyz="0.00000 0.00000 0.00000" rpy="0.00000 0.00000 0.00000"/>
+  </joint>
+
+  <joint name="left_arm_mount_joint" type="fixed">
+    <parent link="torso_tabletop_link"/>
+    <child link="left_arm_base_link"/>
+    <origin xyz="0.06600 0.21500 0.12800" rpy="0.00000 0.00000 0.00000"/>
+  </joint>
+
+  <joint name="left_shoulder_pan_joint" type="revolute">
+    <parent link="left_arm_base_link"/>
+    <child link="left_shoulder_link"/>
+    <origin xyz="0.00000 0.00000 0.06256" rpy="0.00000 0.00000 0.00000"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-2.61799" upper="2.61799" effort="9.320" velocity="3.250"/>
+    <dynamics damping="0.0800" friction="0.0200"/>
+  </joint>
+
+  <joint name="left_shoulder_lift_joint" type="revolute">
+    <parent link="left_shoulder_link"/>
+    <child link="left_upper_arm_link"/>
+    <origin xyz="0.02903 0.00000 0.05822" rpy="0.00000 0.00000 0.00000"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-1.48353" upper="1.30900" effort="9.320" velocity="3.250"/>
+    <dynamics damping="0.0800" friction="0.0200"/>
+  </joint>
+
+  <joint name="left_elbow_flex_joint" type="revolute">
+    <parent link="left_upper_arm_link"/>
+    <child link="left_lower_arm_link"/>
+    <origin xyz="0.04117 0.00000 0.12851" rpy="0.00000 0.00000 0.00000"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-1.65806" upper="1.39626" effort="9.320" velocity="3.250"/>
+    <dynamics damping="0.0800" friction="0.0200"/>
+  </joint>
+
+  <joint name="left_wrist_flex_joint" type="revolute">
+    <parent link="left_lower_arm_link"/>
+    <child link="left_wrist_pitch_link"/>
+    <origin xyz="0.19843 0.00000 -0.00320" rpy="0.00000 0.00000 0.00000"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-0.95993" upper="1.65806" effort="2.940" velocity="5.200"/>
+    <dynamics damping="0.0800" friction="0.0200"/>
+  </joint>
+
+  <joint name="left_wrist_yaw_joint" type="revolute">
+    <parent link="left_wrist_pitch_link"/>
+    <child link="left_wrist_yaw_link"/>
+    <origin xyz="0.02813 0.00000 0.00000" rpy="0.00000 0.00000 0.00000"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-1.57080" upper="1.57080" effort="2.940" velocity="5.200"/>
+    <dynamics damping="0.0800" friction="0.0200"/>
+  </joint>
+
+  <joint name="left_wrist_roll_joint" type="revolute">
+    <parent link="left_wrist_yaw_link"/>
+    <child link="left_gripper_link"/>
+    <origin xyz="0.06099 0.00000 -0.02424" rpy="0.00000 0.00000 0.00000"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-2.79253" upper="2.79253" effort="2.940" velocity="5.200"/>
+    <dynamics damping="0.0800" friction="0.0200"/>
+  </joint>
+
+  <joint name="left_gripper_joint" type="revolute">
+    <parent link="left_gripper_link"/>
+    <child link="left_moving_jaw_link"/>
+    <origin xyz="0.02161 0.00000 0.02021" rpy="0.00000 0.00000 0.00000"/>
+    <axis xyz="0 -1 0"/>
+    <limit lower="-0.08727" upper="1.65806" effort="2.940" velocity="5.200"/>
+    <dynamics damping="0.0800" friction="0.0200"/>
+  </joint>
+
+  <joint name="left_tcp_joint" type="fixed">
+    <parent link="left_gripper_link"/>
+    <child link="left_tcp_link"/>
+    <origin xyz="0.10000 0.00000 0.00000" rpy="0.00000 0.00000 0.00000"/>
+  </joint>
+
+  <joint name="right_arm_mount_joint" type="fixed">
+    <parent link="torso_tabletop_link"/>
+    <child link="right_arm_base_link"/>
+    <origin xyz="0.06600 -0.21500 0.12800" rpy="0.00000 0.00000 0.00000"/>
+  </joint>
+
+  <joint name="right_shoulder_pan_joint" type="revolute">
+    <parent link="right_arm_base_link"/>
+    <child link="right_shoulder_link"/>
+    <origin xyz="0.00000 0.00000 0.06256" rpy="0.00000 0.00000 0.00000"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-2.61799" upper="2.61799" effort="9.320" velocity="3.250"/>
+    <dynamics damping="0.0800" friction="0.0200"/>
+  </joint>
+
+  <joint name="right_shoulder_lift_joint" type="revolute">
+    <parent link="right_shoulder_link"/>
+    <child link="right_upper_arm_link"/>
+    <origin xyz="0.02903 0.00000 0.05822" rpy="0.00000 0.00000 0.00000"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-1.48353" upper="1.30900" effort="9.320" velocity="3.250"/>
+    <dynamics damping="0.0800" friction="0.0200"/>
+  </joint>
+
+  <joint name="right_elbow_flex_joint" type="revolute">
+    <parent link="right_upper_arm_link"/>
+    <child link="right_lower_arm_link"/>
+    <origin xyz="0.04117 0.00000 0.12851" rpy="0.00000 0.00000 0.00000"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-1.65806" upper="1.39626" effort="9.320" velocity="3.250"/>
+    <dynamics damping="0.0800" friction="0.0200"/>
+  </joint>
+
+  <joint name="right_wrist_flex_joint" type="revolute">
+    <parent link="right_lower_arm_link"/>
+    <child link="right_wrist_pitch_link"/>
+    <origin xyz="0.19843 0.00000 -0.00320" rpy="0.00000 0.00000 0.00000"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-0.95993" upper="1.65806" effort="2.940" velocity="5.200"/>
+    <dynamics damping="0.0800" friction="0.0200"/>
+  </joint>
+
+  <joint name="right_wrist_yaw_joint" type="revolute">
+    <parent link="right_wrist_pitch_link"/>
+    <child link="right_wrist_yaw_link"/>
+    <origin xyz="0.02813 0.00000 0.00000" rpy="0.00000 0.00000 0.00000"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-1.57080" upper="1.57080" effort="2.940" velocity="5.200"/>
+    <dynamics damping="0.0800" friction="0.0200"/>
+  </joint>
+
+  <joint name="right_wrist_roll_joint" type="revolute">
+    <parent link="right_wrist_yaw_link"/>
+    <child link="right_gripper_link"/>
+    <origin xyz="0.06099 0.00000 -0.02424" rpy="0.00000 0.00000 0.00000"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-2.79253" upper="2.79253" effort="2.940" velocity="5.200"/>
+    <dynamics damping="0.0800" friction="0.0200"/>
+  </joint>
+
+  <joint name="right_gripper_joint" type="revolute">
+    <parent link="right_gripper_link"/>
+    <child link="right_moving_jaw_link"/>
+    <origin xyz="0.02161 0.00000 0.02021" rpy="0.00000 0.00000 0.00000"/>
+    <axis xyz="0 -1 0"/>
+    <limit lower="-0.08727" upper="1.65806" effort="2.940" velocity="5.200"/>
+    <dynamics damping="0.0800" friction="0.0200"/>
+  </joint>
+
+  <joint name="right_tcp_joint" type="fixed">
+    <parent link="right_gripper_link"/>
+    <child link="right_tcp_link"/>
+    <origin xyz="0.10000 0.00000 0.00000" rpy="0.00000 0.00000 0.00000"/>
+  </joint>
+
+  <joint name="head_pan_joint" type="revolute">
+    <parent link="torso_tabletop_link"/>
+    <child link="neck_yoke_link"/>
+    <origin xyz="0.01800 0.00000 0.29950" rpy="0.00000 0.00000 0.00000"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-2.35619" upper="2.35619" effort="2.000" velocity="6.000"/>
+    <dynamics damping="0.0800" friction="0.0200"/>
+  </joint>
+
+  <joint name="head_tilt_joint" type="revolute">
+    <parent link="neck_yoke_link"/>
+    <child link="ard_head_link"/>
+    <origin xyz="0.00000 0.00000 0.10950" rpy="0.00000 0.00000 0.00000"/>
+    <axis xyz="0 -1 0"/>
+    <limit lower="-1.04720" upper="0.61087" effort="4.000" velocity="4.900"/>
+    <dynamics damping="0.0800" friction="0.0200"/>
+  </joint>
+
+  <joint name="head_tof_link_joint" type="fixed">
+    <parent link="ard_head_link"/>
+    <child link="head_tof_link"/>
+    <origin xyz="0.04800 -0.01650 0.06500" rpy="0.00000 0.00000 0.00000"/>
+  </joint>
+
+  <joint name="head_imu_link_joint" type="fixed">
+    <parent link="ard_head_link"/>
+    <child link="head_imu_link"/>
+    <origin xyz="-0.00600 -0.02600 -0.05600" rpy="0.00000 0.00000 0.00000"/>
+  </joint>
+
+  <joint name="head_cam_left_link_joint" type="fixed">
+    <parent link="ard_head_link"/>
+    <child link="head_cam_left_link"/>
+    <origin xyz="0.04800 0.04850 0.06253" rpy="0.00000 0.00000 0.00000"/>
+  </joint>
+
+  <joint name="head_cam_right_link_joint" type="fixed">
+    <parent link="ard_head_link"/>
+    <child link="head_cam_right_link"/>
+    <origin xyz="0.04800 -0.04850 0.06253" rpy="0.00000 0.00000 0.00000"/>
+  </joint>
+
+  <joint name="head_cam_left_optical_frame_joint" type="fixed">
+    <parent link="head_cam_left_link"/>
+    <child link="head_cam_left_optical_frame"/>
+    <origin xyz="0.00000 0.00000 0.00000" rpy="-1.57080 0.00000 -1.57080"/>
+  </joint>
+
+  <joint name="head_cam_right_optical_frame_joint" type="fixed">
+    <parent link="head_cam_right_link"/>
+    <child link="head_cam_right_optical_frame"/>
+    <origin xyz="0.00000 0.00000 0.00000" rpy="-1.57080 0.00000 -1.57080"/>
+  </joint>
+
+  <joint name="head_tof_optical_frame_joint" type="fixed">
+    <parent link="head_tof_link"/>
+    <child link="head_tof_optical_frame"/>
+    <origin xyz="0.00000 0.00000 0.00000" rpy="-1.57080 0.00000 -1.57080"/>
+  </joint>
+
+  <ros2_control name="CotBotGazeboSystem" type="system">
+    <hardware>
+      <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+    </hardware>
+    <joint name="left_shoulder_pan_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="left_shoulder_lift_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="left_elbow_flex_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="left_wrist_flex_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="left_wrist_yaw_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="left_wrist_roll_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="left_gripper_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="right_shoulder_pan_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="right_shoulder_lift_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="right_elbow_flex_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="right_wrist_flex_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="right_wrist_yaw_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="right_wrist_roll_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="right_gripper_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="head_pan_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="head_tilt_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+  </ros2_control>
+
+  <gazebo>
+    <plugin filename="gz_ros2_control-system" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+      <parameters>$(find cotbot_gazebo)/config/controllers_tabletop_am200.yaml</parameters>
+    </plugin>
+  </gazebo>
+
+</robot>
+

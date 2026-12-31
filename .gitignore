@@ -1,0 +1,29 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ROS 2 colcon workspace build outputs
+build/
+install/
+log/
+
+# Secrets & local environment files (never commit!)
+.env
+.env.*
+*.pem
+*.key
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

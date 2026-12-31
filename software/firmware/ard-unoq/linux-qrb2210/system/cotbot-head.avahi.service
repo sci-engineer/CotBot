@@ -1,0 +1,13 @@
+<?xml version="1.0" standalone='no'?>
+<!DOCTYPE service-group SYSTEM "avahi-service.dtd">
+<service-group>
+  <name replace-wildcards="yes">CotBot Head on %h</name>
+  <service>
+    <type>_cotbot._tcp</type>
+    <port>8080</port>
+    <txt-record>variant=ard-mod</txt-record>
+    <txt-record>protocol=1.0.0</txt-record>
+    <txt-record>rtsp_port=8554</txt-record>
+    <txt-record>webrtc_port=8889</txt-record>
+  </service>
+</service-group>

@@ -1,0 +1,7 @@
+part_id,name,module,category,currency,unit_price,sourcing,notes
+COM-002,Waveshare ST3215-HS Serial Bus Servo,base_core,electronic,USD,24.50,Local Distributor Bulk,Custom discounted servo price
+COM-022,PETG-HS 1.75 mm Filament Spool,base_core,mechanical,USD,17.50,Local Filament Supplier,Bulk spool pricing
+ARD-001,Arduino UNO Q (4 GB),head_ard,electronic,USD,55.00,University Edu Store,Academic discount
+AM2-001,Feetech STS3095 High-Torque Bus Servo,arm_am200_single,electronic,USD,46.00,Feetech Direct Bulk,6-pack AM-ARM200 servo discount
+TTR-001,Single Calibration Plate (600x330x5.0 mm 6061-T6 Al),tabletop_am200_rig,mechanical,USD,55.00,Local Fiber-Laser Shop,In-house laser cut quote
+MOB-001,24V (8S 25.6V) 20-30Ah LiFePO4 Battery + 40A+ BMS,mobility_diff_base,electronic,USD,145.00,Direct Battery Supplier,Direct 8S pack quote

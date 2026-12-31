@@ -1,0 +1,122 @@
+part_id,name,module,category,currency,unit_price,sourcing,notes
+COM-001,Waveshare Industrial USB 3.2 Gen1 Hub,base_core,electronic,GBP,23.0,Waveshare / Amazon UK / The Pi Hut / Pimoroni,Base USB backbone on tray_base_hub
+COM-002,Waveshare ST3215-HS Serial Bus Servo,base_core,electronic,GBP,22.5,Waveshare / Amazon UK / The Pi Hut / Pimoroni,Pan and tilt actuators driven by ESP32-P4 bus #1
+COM-003,Waveshare ESP32-P4-Core-DEV-KIT,base_core,electronic,GBP,9.0,Waveshare / Amazon UK / The Pi Hut / Pimoroni,Deterministic real-time base controller on tray_base_ctrl
+COM-004,Base Perfboard & 74AHCT126 3-Bus Servo Interface Kit,base_core,electronic,GBP,4.1,DigiKey / Amazon UK / The Pi Hut / Pimoroni,Eliminates 3x discrete Bus Servo Driver boards (Neck + L/R Arms)
+COM-005,INMP441 Circular I2S MEMS Microphone,base_core,electronic,GBP,2.0,Amazon UK / The Pi Hut / Pimoroni,Quiet fan-free & speaker-free Base acoustic zone
+COM-006,HLK-LD2420 24 GHz Human Presence Radar,base_core,electronic,GBP,3.7,AliExpress / Amazon UK / The Pi Hut / Pimoroni,Clamped in base_front_sensor_bar on ESP32-P4 UART 4
+COM-007,Compact USB 3.0 to Gigabit Ethernet Dongle + D-Series RJ45,base_core,electronic,GBP,10.7,Amazon UK / DigiKey / The Pi Hut / Pimoroni,Wired Gigabit LAN pass-through at rear X=-66 mm
+COM-008,USB 3.0 Type-A M-F Extension Cable,base_core,electronic,GBP,5.7,Amazon UK / Flipkart,Allows external PC host override of Base USB hub
+COM-009,4-Pin Molex Mini-Fit Jr. Panel-Mount Signal Set,base_core,electronic,GBP,3.3,DigiKey / Mouser / The Pi Hut / Pimoroni,Arm L/R servo buses + CAN-FD H/L rear outputs (X=+50/+70)
+COM-010,Short Flexible Internal USB Cables,base_core,electronic,GBP,3.3,Amazon UK / The Pi Hut / Pimoroni,Flexible coaxial pan/tilt & hub interconnects
+COM-011,Hookup Wire and Crimp Terminal Kit,base_core,electronic,GBP,6.6,Amazon UK / The Pi Hut / Pimoroni,Internal power & signal harness across rear wire trunk
+COM-015,6808-2RS Thin-Section Ball Bearing,base_core,mechanical,GBP,4.1,Amazon UK / VXB / IndiaMART,Pan Cartridge & neck_yoke teardrop seats
+COM-016,Hybrid Core Base 3.0 mm Laser-Cut Panels,base_core,mechanical,GBP,9.8,SendCutSend / Ponoko / The Pi Hut / Pimoroni,Never laser-cut ABS or PVC; universal 75x M3 grid floor
+COM-018,M3 Brass Heat-Set Insert Pack,base_core,mechanical,GBP,6.6,CNC Kitchen / Amazon UK / The Pi Hut / Pimoroni,Head/yoke/hubs only (0 brass inserts in hybrid base/plinth shells)
+COM-019,M2 Brass Heat-Set Insert Pack,base_core,mechanical,GBP,5.3,CNC Kitchen / Amazon UK / The Pi Hut / Pimoroni,IMU + head clips + small board mounts
+COM-020,Core Hybrid M5/M3/M2 Fastener Captive-Nut & Magnet Kit,base_core,mechanical,GBP,13.1,Amazon UK / RS Components UK / The Pi Hut / Pimoroni,Hybrid cheeks + Pan Cartridge + 14x head_rear captive M3 nuts
+COM-022,PETG-HS 1.75 mm Filament Spool,base_core,mechanical,GBP,16.4,Overture / eSUN / The Pi Hut / Pimoroni,2x 1 kg covers base + yoke + head_rear + head
+COV-001,Hybrid Bottom Cover 3.0 mm Laser-Cut Panels,plinth_bottom_cover,mechanical,GBP,3.7,SendCutSend / Ponoko / The Pi Hut / Pimoroni,Pairs w/ cheek_19mm_bottom L/R (omit on plinth_mobility)
+COV-002,Bottom Cover Captive-Nut Hardware & Rubber Feet,plinth_bottom_cover,mechanical,GBP,2.9,Amazon UK / The Pi Hut / Pimoroni,Flush 19 mm holeless desktop cover hardware
+PLM-001,plinth_mobility 3DP PETG-HS Structural Adapter,plinth_mobility,mechanical,GBP,9.0,Overture / eSUN / The Pi Hut / Pimoroni,Shared adapter for Tabletop AM-ARM200 & Mobile Scissor Base
+PLM-002,plinth_mobility Mounting Fastener Kit,plinth_mobility,mechanical,GBP,5.3,Amazon UK / RS Components UK / The Pi Hut / Pimoroni,Bolts hybrid torso onto 600x330 plate or scissor_mount_plate
+ARD-001,Arduino UNO Q (4 GB),head_ard,electronic,GBP,48.4,Arduino / DigiKey / The Pi Hut / Pimoroni,Onboard Linux + MCU on ard_tray_uno_q_media
+ARD-002,Arduino UNO Media Carrier,head_ard,electronic,GBP,20.5,Arduino / DigiKey / The Pi Hut / Pimoroni,Dual stereo CSI + DSI + line-out carrier
+ARD-004,Waveshare 5-DSI-TOUCH-A 5.0-inch Touch LCD,head_ard,electronic,GBP,45.1,Waveshare / Amazon UK / The Pi Hut / Pimoroni,Mounts in ard-mod/ard_head_front.3mf w/ 4x ard_lcd_clip
+ARD-005,IMX219 8MP MIPI-CSI Camera Module,head_ard,electronic,GBP,20.5,Arducam / Waveshare / The Pi Hut / Pimoroni,Protected by twin magnetic N52 ard_camera_shutter
+ARD-006,22-Pin 0.5 mm CSI FFC Ribbon Cables,head_ard,electronic,GBP,2.0,Arducam / The Pi Hut / Pimoroni,Dual CSI0/CSI1 FFC ribbons
+ARD-007,Ultra-Quiet 40x40x10 mm 5V 4-Pin PWM Ceiling Fan,head_ard,electronic,GBP,12.3,Noctua / Amazon UK / DigiKey,Mounts in unchanged head_rear ceiling plenums (<0.13 uT @ IMU)
+ARD-008,Shielded 3.5 mm Stereo Speaker Line-Out Cable,head_ard,electronic,GBP,2.0,Amazon UK / The Pi Hut / Pimoroni,Routes Media Carrier audio directly to SBC TPA3110 amp
+ARD-009,CAN-FD Transceiver Module,head_ard,electronic,GBP,3.7,Waveshare / DigiKey / The Pi Hut / Pimoroni,CAN-FD bus on ard_tray_uno_q_media lower strip
+ARD-011,VL53L5CX 8x8 Multizone ToF Imager Breakout,head_ard,electronic,GBP,20.5,SparkFun / The Pi Hut / Pimoroni,Zero-parallax center ToF clamped by mirror-symmetric ard_sensor_bar
+ARD-013,Adafruit BNO085 / BNO086 9-DOF Fused IMU Breakout,head_ard,electronic,GBP,23.8,Adafruit / DigiKey / The Pi Hut / Pimoroni,Zero head speaker magnets; 123-140 mm clear of ceiling fans
+ARD-014,Qwiic / JST-SH 4-Pin Cables,head_ard,electronic,GBP,1.25,SparkFun / Adafruit / The Pi Hut / Pimoroni,I2C sensor daisy chain
+ARD-015,ard-mod Head PETG-HS Filament Allowance,head_ard,mechanical,GBP,2.3,Overture / eSUN / The Pi Hut / Pimoroni,Support-free Z=0 ard-mod prints
+DCD-001,LTC3780 14A Auto Buck-Boost Regulator,plinth_dcdc,electronic,GBP,13.9,Amazon UK / The Pi Hut / Pimoroni,Mounts on 3x tray_dcdc_ltc on universal M3 grid
+DCD-002,5V 5A Step-Down DC-DC Buck Converter,plinth_dcdc,electronic,GBP,2.9,Amazon UK / The Pi Hut / Pimoroni,Mounts on tray_dcdc_5v_fan
+DCD-003,60x60x15 mm 4-Pin PWM Axial Intake Fan,plinth_dcdc,electronic,GBP,4.5,Amazon UK / DigiKey / The Pi Hut / Pimoroni,Replaces separate 54 mm cooling plinth (-54 mm stack height)
+DCD-004,Adafruit EMC2101 I2C PWM Fan Controller + Splitter,plinth_dcdc,electronic,GBP,7.0,Adafruit / DigiKey / The Pi Hut / Pimoroni,Mounts on tray_dcdc_pwm controlled by Base ESP32-P4 I2C
+DCD-005,XT60E-M Panel-Mount 12V Arm Power Output Set,plinth_dcdc,electronic,GBP,4.9,Amazon UK / DigiKey / The Pi Hut / Pimoroni,Isolated Left & Right 12V arm power outputs
+DCD-006,Hybrid DCDC Plinth 3.0 mm Laser-Cut Panels,plinth_dcdc,mechanical,GBP,5.3,SendCutSend / Ponoko / The Pi Hut / Pimoroni,Pairs w/ support-free cheek_78mm L/R (ZERO rockers)
+DCD-007,Hybrid DCDC Plinth PETG-HS & Captive-Nut Fasteners,plinth_dcdc,mechanical,GBP,6.6,Amazon UK / The Pi Hut / Pimoroni,0 shell brass inserts; 0.00 g supports
+BAT-001,4S 12.8V 18-24Ah 3C LiFePO4 Battery Pack + BMS,plinth_bat_pack,electronic,GBP,50.8,Amazon UK / AliExpress / IndiaMART,Optional on Desktop Core; 2x isolated packs standard on Tabletop & Mobile
+BAT-002,Low-Voltage Cutoff & 40-60A MOSFET Pilot Relay Module,plinth_bat_pack,electronic,GBP,8.2,Amazon UK / DigiKey / The Pi Hut / Pimoroni,Optional on tethered Desktop Core; protects SW1 & pack under battery/arm surge
+BAT-003,25A Automotive Blade Fuse + 10SQ045 Diode + Inline XT60,plinth_bat_tethered,electronic,GBP,3.7,Amazon UK / DigiKey / The Pi Hut / Pimoroni,Mandatory overcurrent & reverse-polarity protection (tethered & cordless)
+BAT-004,XT60E-M Direct Power Input + DC-099 M8 Charge Barrel Jack,plinth_bat_tethered,electronic,GBP,2.7,Amazon UK / The Pi Hut / Pimoroni,Unified bench/tethered power inlet & battery charging rear ports
+BAT-005,KCD4-203 3-Pos Rocker Switch (SW1: BATT/OFF/WALL) + 7.5A Charge Fuse & Jack Cap,plinth_bat_tethered,electronic,GBP,3.6,Amazon UK / DigiKey / The Pi Hut / Pimoroni,ONLY plinth tier carrying a front switch across entire robot (cold break-before-make selector; center = true OFF)
+BAT-007,USB/I2C Battery Voltage & Current Monitor,plinth_bat_pack,electronic,GBP,6.1,Adafruit / The Pi Hut / Pimoroni,Optional on tethered Desktop Core; reports live pack voltage & current
+BAT-008,22 mm Hook-and-Loop Battery Retention Straps,plinth_bat_pack,mechanical,GBP,1.25,Amazon UK / The Pi Hut / Pimoroni,Locks 4S LiFePO4 pack cleanly on universal M3 grid
+BAT-009,Hybrid Battery Plinth 3.0 mm Laser-Cut Panels,plinth_bat_tethered,mechanical,GBP,5.3,SendCutSend / Ponoko / The Pi Hut / Pimoroni,Pairs w/ support-free cheek_86mm L/R
+BAT-010,Hybrid Battery Plinth PETG-HS & Captive-Nut Fasteners,plinth_bat_tethered,mechanical,GBP,5.7,Amazon UK / The Pi Hut / Pimoroni,0 shell brass inserts; 0.00 g supports
+SBC-001,SBC Plinth Buck-Boost / USB-C PD Power Converter,plinth_sbc_min,electronic,GBP,9.8,Amazon UK / Pololu / The Pi Hut / Pimoroni,Included in minimal SBC plinth (speakers+amp+DC-DC) & full Edge-AI SBC plinth
+SBC-002,Quiet 40x40x10 mm 5V PWM Rear Exhaust Fan,plinth_sbc_io_fan,electronic,GBP,9.8,Noctua / Amazon UK / DigiKey,Pulls cool air through SBC front center intake duct (full Edge-AI SBC mode)
+SBC-003,Female 12-Pin (2x6) Pmod I/O Header,plinth_sbc_io_fan,electronic,GBP,2.0,DigiKey / Mouser / The Pi Hut / Pimoroni,Dual rear SBC Pmod headers (full Edge-AI SBC mode)
+SBC-004,Hybrid SBC Plinth 3.0 mm Laser-Cut Panels,plinth_sbc_min,mechanical,GBP,5.3,SendCutSend / Ponoko / The Pi Hut / Pimoroni,Pairs w/ support-free cheek_90mm L/R (ALWAYS in Core
+SBC-005,Hybrid SBC Plinth PETG-HS & Captive-Nut Fasteners,plinth_sbc_min,mechanical,GBP,6.6,Amazon UK / The Pi Hut / Pimoroni,0 shell brass inserts; excludes user SBC
+AUD-001,52 mm (2-inch) 4-Ohm 5W-10W Neodymium Full-Range Speaker,plinth_sbc_audio,electronic,GBP,3.7,Amazon UK / Parts Express / AliExpress / The Pi Hut / Pimoroni,Optional HRI Stereo Audio Kit in twin-chamber sbc_speaker_enclosure
+AUD-002,TPA3110 2x15W 12V Class-D Stereo Amplifier Board,plinth_sbc_audio,electronic,GBP,2.9,Amazon UK / AliExpress / The Pi Hut / Pimoroni,Fed directly by Head shielded stereo line-out (zero USB DAC needed!)
+AUD-004,Passive 3.5 mm Ground-Loop Isolator & Speaker Lead Kit,plinth_sbc_audio,electronic,GBP,3.7,Amazon UK / AliExpress / The Pi Hut / Pimoroni,Zero-hiss audio link & twisted L/R speaker + 12V power leads
+AUD-006,SBC Audio 3DP PETG-HS Enclosure/Tray + EVA Gasket & M3 Hardware,plinth_sbc_audio,mechanical,GBP,3.7,Amazon UK / RS Components UK / The Pi Hut / Pimoroni,0.00 g print supports (0 overhangs); sbc/panel_front.dxf already includes twin 52 mm grilles
+AM2-001,Feetech STS3095 High-Torque Bus Servo,arm_am200_single,electronic,GBP,42.6,Feetech / AliExpress / The Pi Hut / Pimoroni,High-torque lower joints (1 kg payload at 52 cm reach)
+AM2-002,Feetech STS3215 Serial Bus Servo,arm_am200_single,electronic,GBP,18.0,Feetech / Waveshare / The Pi Hut / Pimoroni,6+1 DOF wrist & gripper actuators
+AM2-003,AM-ARM200 Power & Signal Harness (Parallel J1-J3 Trunk),arm_am200_single,electronic,GBP,9.8,Amazon UK / The Pi Hut / Pimoroni,Do NOT power all 7 servos serially through J1 5264-3P pins (8-14A load); split 12V/GND at arm base to J1/J2/J3!
+AM2-004,AM-ARM200 PETG-HS Links & Fastener Kit,arm_am200_single,mechanical,GBP,19.7,Overture / eSUN / The Pi Hut / Pimoroni,Open-source AM-ARM200 (liyiteng/AM-ARM) geometry
+TTR-001,Single Calibration Plate (600x330x5.0 mm 6061-T6 Al),tabletop_am200_rig,mechanical,GBP,55.8,SendCutSend / The Pi Hut / Pimoroni / Local Laser,Keeps T_head_to_arm calibrated to +-0.1 mm; pairs w/ unified +210 mm arm_towers_mobile
+TTR-002,Tabletop Non-Slip Rubber Feet & M4 Hardware,tabletop_am200_rig,mechanical,GBP,4.9,Amazon UK / RS Components UK / The Pi Hut / Pimoroni,Elevates 600x330 calibration plate 18 mm above desk (clears M5 tower bolt heads)
+MOB-001,25.6V 24Ah 3C (8S4P) / 30Ah 2C (8S2P) LiFePO4 Battery Pack + BMS,mobility_diff_base,electronic,GBP,135.3,The Pi Hut / Pimoroni / Amazon UK / AliExpress,Rear-biased (Y=+114 mm) in 180 mm lower bay (29 mm top + 32.5 mm rear wire clearance!); dual-position M5 clamp holes (156 mm primary + 210 mm alt); charges directly via pack native separate-port BMS connector!
+MOB-002,6-6.5-inch (Ø165 mm) 24V 250-350W BLDC Hub Motor Wheel w/ Airless Tyre,mobility_diff_base,electronic,GBP,28.7,Amazon UK / AliExpress / The Pi Hut / Pimoroni,"Clamped in 10 mm stacked metal hub_axle_clamp.dxf on Compliant Rocker arms (swappable Option 2: 2x NEMA 23 + TB6600 + 3:1 gears + 6"" PU wheels)"
+MOB-003,BLDC Hall Hub Motor Driver (ZS-X11H 6-60V 400W / JYQD 12-36V 500W),mobility_diff_base,electronic,GBP,11.5,Amazon UK / Probots / The Pi Hut / Pimoroni / AliExpress,Mounts on swappable mob_tray_drv_zsx11h.3mf (or mob_tray_drv_tb6600_dual / foc_universal) on lower-deck 20x20 mm M3 grid; wide 6-60V input runs 24V or 36V hub wheels on 24V 8S LiFePO4 w/ MCU PID & odometry
+MOB-004,Mobility Control MCU (STM32 Nucleo-G474RE / G431RB) + TJA1051 CAN-FD + INA226 + Base BNO085 IMU,mobility_diff_base,electronic,GBP,41.8,DigiKey / Mouser / The Pi Hut / Pimoroni / Amazon UK,BNO085 mounts on deterministic Bay 1 datum (0 -170 52 mm) via mob_tray_imu_bno085.3mf (swappable mob_tray_imu_universal); MCU mounts on mob_tray_mcu_nucleo_g4 / uno_r4 / universal; runs height-safe tilt/E-Stop interlocks + EKF odometry + CAN-FD
+MOB-005,Rear T-Wing E-Stop + 30A Switchable DC Breaker + Native Charge Grommet Kit,mobility_diff_base,electronic,GBP,23.0,Amazon UK / DigiKey / The Pi Hut / Pimoroni,Outboard on T-shaped chassis_rear_bulkhead.dxf (Z=193 mm); uses battery native separate-port BMS charge connector (no XT60E-M or KCD4 charge switch!)
+MOB-006,80x80x25 mm 24V Brushless Intake Cooling Fan,mobility_diff_base,electronic,GBP,6.1,Amazon UK / DigiKey / The Pi Hut / Pimoroni,Bolts to chassis_front_bulkhead.dxf (4x M4x35)
+MOB-007,2-Deck Diff-Drive 5.0 mm 6061-T6 Al Laser-Cut Plate Pack,mobility_diff_base,mechanical,GBP,115.6,SendCutSend / The Pi Hut / Pimoroni / Local Laser,Base up to sensor plate (Z=230 mm / 180 mm battery bay w/ 29 mm top + 32.5 mm rear wire clearance & vertical rib rack grid for rigid L-shelves) + 10 mm stacked metal hub axle clamps; upper deck in scissor_lift
+MOB-008,Mobility Base 2020/2040 Extrusions & Corner Gussets,mobility_diff_base,mechanical,GBP,21.3,Misumi / Amazon UK / The Pi Hut / Pimoroni,Unified European 2020/2040 stock for 180 mm lower battery bay (6x 60 mm standoffs added w/ scissor lift)
+MOB-009,"Mobility 24V Protection, 9-36V->5V 5A Buck & Power Split Harness Kit",mobility_diff_base,electronic,GBP,24.6,Amazon UK / DigiKey / The Pi Hut / Pimoroni,Mounts on Bay 4R 2-tier rib-rack corridor (Lower mob_tray_power_ina226 on deck + Upper gusseted L-shelf mob_tray_power_upper_protect_fuse bolted directly to 5mm Al rib via 5x M3x12 — ZERO flimsy standoffs & +69 mm clear of 360-deg casters; NEVER use AC TRIAC SSR-40DA on 24V DC!)
+MOB-010,Ø75x26 mm Heavy-Duty Swivel Caster (H=95 mm),mobility_diff_base,mechanical,GBP,7.0,Amazon UK / RS Components UK / The Pi Hut / Pimoroni,Bolts to caster_mount_plate.dxf + 45-deg 2040 risers
+MOB-011,Compliant Rocker Suspension Hardware,mobility_diff_base,mechanical,GBP,12.3,Misumi / Amazon UK / The Pi Hut / Pimoroni,+8 mm droop / -6 mm bump threshold compliance (hub wheel internal bearings remove outrigger caps)
+MOB-012,Diff-Drive PETG-HS Prints & Full Mobility Fastener Kit,mobility_diff_base,mechanical,GBP,31.2,Overture / Amazon UK / The Pi Hut / Pimoroni,"Includes 8x 2020 T-nuts + 25x M3x12 tray/rib-rack bolts + 4x M3x16 & 8x M3x10 cliff ToF mount bolts/nylocs (zero standoffs, zero shell brass inserts!)"
+MOB-013,Front & Rear VL53L5CX 8x8 Cliff / Obstacle ToF Imager + Qwiic Cable,mobility_diff_base,electronic,GBP,22.1,SparkFun / The Pi Hut / Pimoroni / Amazon UK,Mounts on 2x 0.00 g-sup mob_cliff_tof_mount.3mf (35 deg down on 46x32.5 mm F/R windows; sweeps 11.3-86.5 cm for cliffs & low obstacles; 0-45 deg swap)
+SCI-001,NEMA 23 2.2 N-m Stepper Motor (76 mm) + TB6600 Driver,scissor_lift,electronic,GBP,26.2,Amazon UK / StepperOnline / The Pi Hut / Pimoroni,Side-mounted driving 2.5:1 (16T:40T m=1.5 13 mm) PETG-HS spur gears onto TR12x2 (bed->kitchen ~12 s)
+SCI-002,Scissor Limit Switches & Pinch-Free Signal Wrap (Opt. VL53L4CD Height ToF),scissor_lift,electronic,GBP,7.8,Amazon UK / Pololu / Adafruit / The Pi Hut / Pimoroni,Horizontal perpendicular-approach lower (0 mm bed +4.5 mm clear at desk 50 mm!) & upper (361.3 mm clearing 355 mm high_shelf!) end-stops & ToF drop straight through aligned (-102 -162) (-148 +18) & (-70 -173) grommets to Bay 2L MCU (PB0/PC1 or A2/A3 + I2C)!
+SCI-003,Zero-Bending Scissor 5.0 mm 6061-T6 Al Laser-Cut Plates,scissor_lift,mechanical,GBP,131.2,SendCutSend / The Pi Hut / Pimoroni / Local Laser,14 flat 2D laser-cut plates incl. lower scissor baseplate; tab-and-slot alignment (+-0.05 mm)
+SCI-004,Scissor 2020/2040 Extrusion Rail & Crossbeam Pack,scissor_lift,mechanical,GBP,27.9,Misumi / Amazon UK / The Pi Hut / Pimoroni,Zero sheet-metal bending guide rails & flat crossbeam
+SCI-005,TR12x2 Self-Locking Leadscrew Thrust Bearing & 2.5:1 Gear Hardware Pack,scissor_lift,mechanical,GBP,31.2,Amazon UK / Misumi / The Pi Hut / Pimoroni,Single-start λ=3.31 deg unconditionally self-locking (300+ kgf); SF=3.0x collapsed / 4.5x desk Profile E spur stage
+SCI-006,Ø10 mm Hardened Steel Shafts 6000-2RS Rollers & Collars,scissor_lift,mechanical,GBP,42.6,RS Components UK / Misumi / The Pi Hut / Pimoroni,Double-X truss axles + smooth track rollers
+MLS-001,60 mm Mezzanine Mounting Standoff Kit (Base + Scissor Lift),mobility_lift_standoffs,mechanical,GBP,6.6,Misumi / Amazon UK / The Pi Hut / Pimoroni,Mounts scissor lift baseplate 60 mm above mobility_sensor_deck forming open 360-deg Sensor Mezzanine
+ATW-001,Mobile +210 mm Arm Wings + Shear Webs + Tie-Bar (5 mm Al),arm_towers_mobile,mechanical,GBP,55.8,SendCutSend / The Pi Hut / Pimoroni / Local Laser,Sets AM-ARM200 J2 shoulders cleanly below ard-mod stereo eyes
+ATW-002,Mobile +210 mm 2020 Arm Tower Extrusions Bolts & PETG Collars,arm_towers_mobile,mechanical,GBP,29.5,Misumi / Amazon UK / The Pi Hut / Pimoroni,Zero-waste 4x 1m 2020 total w/ chassis+scissor; closed-portal towers onto scissor_mount_plate
+PSU-001,Mean Well LRS-350-12 12V 29A (350W) SMPS + Dual 12 AWG XT60 Harness,psu_12v_smps_350w,electronic,GBP,27.9,DigiKey / Mouser / Amazon UK / The Pi Hut / Pimoroni,Recommended tethered Tabletop dual AM-ARM200 power supply into batt #1/#2 rear XT60E-M (use LRS-200-12 17A for single arm)
+PSU-002,Mean Well LRS-150-12 12V 12.5A (150W) SMPS + 14 AWG XT60 Harness,psu_12v_smps_150w,electronic,GBP,18.0,DigiKey / Mouser / Amazon UK / The Pi Hut / Pimoroni,Recommended tethered Desktop Core power supply into batt rear XT60E-M (no arms)
+PSU-003,12V 8A (96W) Desktop AC-DC Power Adapter (5.5x2.1 mm Barrel),psu_12v_mcu_8a,electronic,GBP,13.1,DigiKey / Amazon UK / The Pi Hut / Pimoroni,Direct plug-in DC wall supply for 100% 3DP Core-only ESP32-P4 base_shell rear DC-099 jack (<6A peak)
+MCU-001,Waveshare ESP32-P4-NANO-WIFI6-DB,head_mcu,electronic,GBP,18.0,Waveshare / Amazon UK / The Pi Hut / Pimoroni,Mounts on mcu_tray_nano (or pi_p4/universal) in shared head_rear
+MCU-002,Enclosed 3W 4-Ohm 40x28 mm Cavity Speaker,head_mcu,electronic,GBP,2.5,Waveshare / Amazon UK / The Pi Hut / Pimoroni,Top-of-head speaker in shared head_rear
+MCU-003,2.4/5 GHz FPC Wi-Fi Antenna,head_mcu,electronic,GBP,2.0,Waveshare / The Pi Hut / Pimoroni,Wireless antenna
+MCU-004,Waveshare 4.3-inch DSI Capacitive Touch LCD,head_mcu,electronic,GBP,27.9,Waveshare / Amazon UK / The Pi Hut / Pimoroni,Mounts in cotbot-mcu-core/3d-print/head_front.3mf w/ 4x lcd_clip
+MCU-005,Arducam 5MP OV5647 VCM Autofocus CSI Camera,head_mcu,electronic,GBP,20.5,Arducam / Amazon UK / The Pi Hut / Pimoroni,Protected by magnetic N52 camera_shutter
+MCU-006,CSI FFC Ribbon Cable,head_mcu,electronic,GBP,2.9,Arducam / The Pi Hut / Pimoroni,Camera ribbon
+MCU-007,VL53L5CX 8x8 Multizone ToF Imager Breakout,head_mcu,electronic,GBP,20.5,SparkFun / The Pi Hut / Pimoroni,Drop-in pegs clamped by sensor_bar
+MCU-008,HLK-LD2420 24 GHz Human Motion Radar,head_mcu,electronic,GBP,2.9,Amazon UK / The Pi Hut / Pimoroni,Drop-in pegs clamped by sensor_bar
+MCU-009,INMP441 Circular I2S MEMS Microphone,head_mcu,electronic,GBP,2.0,Amazon UK / The Pi Hut / Pimoroni,Left + Right chin stereo mics w/ mic_clamp
+MCU-010,Adafruit BNO085 9-DOF Fused IMU Breakout,head_mcu,electronic,GBP,23.8,Adafruit / DigiKey / The Pi Hut / Pimoroni,Mounts in shared common/head_rear.3mf floor bay
+MCU-011,TXS0102 2-Ch Bidirectional Level Shifter,head_mcu,electronic,GBP,1.25,Amazon UK / DigiKey / The Pi Hut / Pimoroni,Servo UART interface
+MCU-012,mcu-mod Head PETG-HS Filament Allowance,head_mcu,mechanical,GBP,2.0,Overture / eSUN / The Pi Hut / Pimoroni,Support-free Z=0 cotbot-mcu-core head prints
+M3D-001,Waveshare Industrial USB 3.2 Gen1 Hub (2-IN 4-OUT),base_core_3dp_mcu,electronic,GBP,23.0,Waveshare / Amazon UK / The Pi Hut / Pimoroni,Monolithic 3DP base USB backbone
+M3D-002,Waveshare ST3215-HS Serial Bus Servo,base_core_3dp_mcu,electronic,GBP,22.5,Waveshare / Amazon UK / The Pi Hut / Pimoroni,Pan & tilt actuators
+M3D-003,SmartElex / Waveshare Serial Bus Servo Driver Board,base_core_3dp_mcu,electronic,GBP,6.6,Waveshare / Amazon UK / The Pi Hut / Pimoroni,Set 2x3 jumper to MCU-UART mode
+M3D-004,LTC3780 14A Auto Buck-Boost Regulator,base_core_3dp_mcu,electronic,GBP,13.9,Amazon UK / The Pi Hut / Pimoroni,Pre-adjust to 12.0 V before connecting servos
+M3D-005,5V 5A Step-Down DC-DC Buck Converter,base_core_3dp_mcu,electronic,GBP,2.9,Amazon UK / The Pi Hut / Pimoroni,Powers ESP32-P4-NANO + 4.3-in LCD + sensors
+M3D-006,15SQ045 15A/45V Axial Schottky Diode,base_core_3dp_mcu,electronic,GBP,0.5,DigiKey / Amazon UK / The Pi Hut / Pimoroni,Protects monolithic base_shell against reverse-polarity input
+M3D-007,USB Type-A Female Breakout Board,base_core_3dp_mcu,electronic,GBP,4.3,SparkFun / DigiKey / The Pi Hut / Pimoroni,Mounts inside adaptor_base / adaptor_lid
+M3D-008,USB Type-A 4-Pin Male DIY Solder Plug,base_core_3dp_mcu,electronic,GBP,1.0,Amazon UK / The Pi Hut / Pimoroni,Blocks VBUS back-feed on Hub USB1/USB2
+M3D-009,1N5822 3A/40V Axial Schottky Diode,base_core_3dp_mcu,electronic,GBP,0.2,DigiKey / Amazon UK / The Pi Hut / Pimoroni,Fits inside adaptor wiring corridor
+M3D-010,USB 3.0 Type-A M-F Extension Cable (0.5 m),base_core_3dp_mcu,electronic,GBP,5.7,Amazon UK / Flipkart,Connects to Waveshare Hub IN1
+M3D-011,Short Flexible Internal USB Cables (0.5-0.75 m),base_core_3dp_mcu,electronic,GBP,3.3,Amazon UK / The Pi Hut / Pimoroni,Low torsional drag through Ø22.4 mm neck bore
+M3D-012,DC-099 Metal M8 Panel Barrel Jack (5.5x2.1 mm 10A),base_core_3dp_mcu,electronic,GBP,1.0,Amazon UK / The Pi Hut / Pimoroni,Accepts 12V 6-8A barrel DC adapter directly
+M3D-013,KCD4-203 6-Pin DPDT Rocker Switch (SW1),base_core_3dp_mcu,electronic,GBP,1.25,Amazon UK / DigiKey / The Pi Hut / Pimoroni,Master power switch for monolithic 3DP base
+M3D-014,Hookup Wire + Heat-Shrink + 6.3 mm Spade Kit,base_core_3dp_mcu,electronic,GBP,6.6,Amazon UK / The Pi Hut / Pimoroni,Internal power & signal harness
+M3D-015,6808-2RS Thin-Section Ball Bearing,base_core_3dp_mcu,mechanical,GBP,4.1,Amazon UK / VXB / IndiaMART,Pan housing & neck_yoke teardrop seats
+M3D-016,M3 Brass Heat-Set Insert Pack (180-200 pcs),base_core_3dp_mcu,mechanical,GBP,8.2,CNC Kitchen / Amazon UK / The Pi Hut / Pimoroni,Covers base_shell + yoke + head_rear + head_front
+M3D-017,M2 Brass Heat-Set Insert Pack (50 pcs),base_core_3dp_mcu,mechanical,GBP,5.7,CNC Kitchen / Amazon UK / The Pi Hut / Pimoroni,Trays + IMU + head clips
+M3D-018,Monolithic 3DP Core M5/M3/M2 Fastener Captive-Nut & Magnet Kit,base_core_3dp_mcu,mechanical,GBP,15.6,Amazon UK / RS Components UK / The Pi Hut / Pimoroni,Zero laser-cut panels required (100% 3DP base + top + cover)
+M3D-019,Self-Adhesive Rubber Feet (12 mm diameter),base_core_3dp_mcu,mechanical,GBP,0.1,Amazon UK / The Pi Hut / Pimoroni,Desk anti-slip pads
+M3D-020,PETG-HS 1.75 mm Filament Spool (100% 3DP Base + Yoke + Head),base_core_3dp_mcu,mechanical,GBP,18.0,Overture / eSUN / The Pi Hut / Pimoroni,Zero laser cutting required (23 self-contained .3mf + 18 shared common .3mf)

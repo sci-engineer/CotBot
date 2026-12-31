@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cotbot-host"
+version = "0.2.0"
+description = "Cross-platform, SBC-optimized host libraries, desktop GUI, browser Web Console & CLI tools for CotBot v02.00 Heads (ROS 2 independent + ROS 2 examples)"
+license = {text = "Apache-2.0"}
+authors = [{name = "Mandeep Singh Bhatia (sci.engineer)", email = "info@sci.engineer"}]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+vision = ["opencv-python>=4.8", "numpy>=1.24", "pillow>=10.0"]
+audio = ["sounddevice>=0.4.6", "numpy>=1.24"]
+gui = ["pillow>=10.0"]
+all = ["opencv-python>=4.8", "numpy>=1.24", "pillow>=10.0", "sounddevice>=0.4.6"]
+
+[project.scripts]
+cotbot-ctl = "cotbot_host.cli:main"
+cotbot-web = "cotbot_host.web_app:main"
+cotbot-gui = "cotbot_host.gui_app:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cotbot_host*"]

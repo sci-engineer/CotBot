@@ -1,0 +1,64 @@
+{
+  "profiles": [
+    {
+      "id": "us_usd",
+      "name": "United States (USD)",
+      "region": "United States",
+      "currency": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "description": "Default US retail pricing (DigiKey, Amazon US, Waveshare, McMaster-Carr).",
+      "csv_file": "us_usd.csv",
+      "json_file": "us_usd.json",
+      "part_count": 121
+    },
+    {
+      "id": "ca_cad",
+      "name": "Canada (CAD)",
+      "region": "Canada",
+      "currency": "CAD",
+      "symbol": "CA$",
+      "decimals": 2,
+      "description": "Canadian retail pricing (DigiKey.ca, Amazon.ca, RobotShop, local laser fab).",
+      "csv_file": "ca_cad.csv",
+      "json_file": "ca_cad.json",
+      "part_count": 121
+    },
+    {
+      "id": "in_inr",
+      "name": "India (INR)",
+      "region": "India",
+      "currency": "INR",
+      "symbol": "₹",
+      "decimals": 0,
+      "description": "Indian supplier pricing (Robu.in, Evelta, Amazon.in, local Bengaluru/Delhi laser fab).",
+      "csv_file": "in_inr.csv",
+      "json_file": "in_inr.json",
+      "part_count": 121
+    },
+    {
+      "id": "eu_eur",
+      "name": "Europe (EUR)",
+      "region": "European Union",
+      "currency": "EUR",
+      "symbol": "€",
+      "decimals": 2,
+      "description": "European indicative pricing incl. VAT allowance (Mouser EU, Botland, 3DJake, Conrad).",
+      "csv_file": "eu_eur.csv",
+      "json_file": "eu_eur.json",
+      "part_count": 121
+    },
+    {
+      "id": "uk_gbp",
+      "name": "United Kingdom (GBP)",
+      "region": "United Kingdom",
+      "currency": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "description": "UK indicative pricing incl. VAT allowance (The Pi Hut, Pimoroni, RS UK, Amazon UK).",
+      "csv_file": "uk_gbp.csv",
+      "json_file": "uk_gbp.json",
+      "part_count": 121
+    }
+  ]
+}

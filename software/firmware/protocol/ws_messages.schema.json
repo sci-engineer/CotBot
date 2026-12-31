@@ -1,0 +1,263 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cotbot.local/schemas/v1/ws_messages.schema.json",
+  "title": "CotBot Head WebSocket Protocol v1 Messages",
+  "description": "Bidirectional JSON envelope schema for /v1/ws across CotBot mcu-mod (ESP32-P4) and ard-mod (Arduino UNO Q) heads.",
+  "type": "object",
+  "required": ["type", "ts_ms"],
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": [
+        "hello",
+        "welcome",
+        "heartbeat",
+        "heartbeat_ack",
+        "ack",
+        "error",
+        "motion.target",
+        "motion.mode",
+        "motion.play",
+        "motion.stop",
+        "display.set",
+        "audio.play",
+        "audio.stop",
+        "camera.config",
+        "sensors.subscribe",
+        "can.tx",
+        "can.rx",
+        "telemetry.motion",
+        "telemetry.imu",
+        "telemetry.tof",
+        "telemetry.radar",
+        "telemetry.audio",
+        "event.touch",
+        "event.radar_wake",
+        "event.watchdog"
+      ]
+    },
+    "seq": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "ts_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "payload": {
+      "type": "object"
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "type": { "const": "hello" } } },
+      "then": {
+        "required": ["payload"],
+        "properties": {
+          "payload": {
+            "type": "object",
+            "required": ["client_name", "protocol_version"],
+            "properties": {
+              "client_name": { "type": "string" },
+              "protocol_version": { "type": "string" },
+              "token": { "type": "string" },
+              "watchdog_ms": { "type": "integer", "minimum": 100, "maximum": 10000 }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "type": { "const": "welcome" } } },
+      "then": {
+        "required": ["payload"],
+        "properties": {
+          "payload": {
+            "type": "object",
+            "required": ["device_id", "head_variant", "protocol_version", "firmware_version", "capability_flags", "role"],
+            "properties": {
+              "device_id": { "type": "string" },
+              "head_variant": { "type": "string", "enum": ["mcu-mod", "ard-mod", "sim"] },
+              "protocol_version": { "type": "string" },
+              "firmware_version": { "type": "string" },
+              "capability_flags": { "type": "integer", "minimum": 0 },
+              "role": { "type": "string", "enum": ["viewer", "operator", "admin"] },
+              "watchdog_ms": { "type": "integer" }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "type": { "const": "motion.target" } } },
+      "then": {
+        "required": ["payload"],
+        "properties": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "pan_deg": { "type": "number", "minimum": -168.0, "maximum": 168.0 },
+              "tilt_deg": { "type": "number", "minimum": -60.0, "maximum": 35.0 },
+              "max_vel_deg_s": { "type": "number", "minimum": 1.0, "maximum": 300.0 },
+              "acc_deg_s2": { "type": "number", "minimum": 10.0, "maximum": 1000.0 },
+              "eye_first_gaze": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "type": { "const": "motion.mode" } } },
+      "then": {
+        "required": ["payload"],
+        "properties": {
+          "payload": {
+            "type": "object",
+            "required": ["mode"],
+            "properties": {
+              "mode": { "type": "string", "enum": ["active", "compliant", "torque_off", "park"] }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "type": { "const": "display.set" } } },
+      "then": {
+        "required": ["payload"],
+        "properties": {
+          "payload": {
+            "type": "object",
+            "required": ["mode"],
+            "properties": {
+              "mode": { "type": "string", "enum": ["face", "image", "animation", "camera_preview", "text"] },
+              "expression": { "type": "string" },
+              "asset": { "type": "string" },
+              "source": { "type": "string" },
+              "title": { "type": "string" },
+              "body": { "type": "string" },
+              "gaze_x": { "type": "number", "minimum": -1.0, "maximum": 1.0 },
+              "gaze_y": { "type": "number", "minimum": -1.0, "maximum": 1.0 },
+              "ttl_ms": { "type": "integer", "minimum": 0 }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "type": { "const": "sensors.subscribe" } } },
+      "then": {
+        "required": ["payload"],
+        "properties": {
+          "payload": {
+            "type": "object",
+            "properties": {
+              "motion_hz": { "type": "integer", "minimum": 0, "maximum": 100 },
+              "imu_hz": { "type": "integer", "minimum": 0, "maximum": 200 },
+              "imu_mode": { "type": "string", "enum": ["raw", "processed", "both"] },
+              "tof_hz": { "type": "integer", "minimum": 0, "maximum": 30 },
+              "radar_hz": { "type": "integer", "minimum": 0, "maximum": 20 },
+              "audio_hz": { "type": "integer", "minimum": 0, "maximum": 50 }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "type": { "const": "telemetry.motion" } } },
+      "then": {
+        "required": ["payload"],
+        "properties": {
+          "payload": {
+            "type": "object",
+            "required": ["mode", "pan_deg", "tilt_deg", "moving"],
+            "properties": {
+              "mode": { "type": "string" },
+              "pan_deg": { "type": "number" },
+              "tilt_deg": { "type": "number" },
+              "target_pan_deg": { "type": "number" },
+              "target_tilt_deg": { "type": "number" },
+              "pan_load_pct": { "type": "number" },
+              "tilt_load_pct": { "type": "number" },
+              "bus_voltage_v": { "type": "number" },
+              "moving": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "type": { "const": "telemetry.imu" } } },
+      "then": {
+        "required": ["payload"],
+        "properties": {
+          "payload": {
+            "type": "object",
+            "required": ["driver", "model", "data_mode", "processing_source", "has_raw", "has_processed", "raw", "processed"],
+            "properties": {
+              "timestamp_us": { "type": "integer" },
+              "driver": { "type": "string" },
+              "model": { "type": "string" },
+              "data_mode": { "type": "string", "enum": ["raw", "processed", "both"] },
+              "processing_source": { "type": "string", "enum": ["none", "imu_onchip", "firmware_sw"] },
+              "has_raw": { "type": "boolean" },
+              "has_processed": { "type": "boolean" },
+              "raw": {
+                "type": ["object", "null"],
+                "properties": {
+                  "accel_m_s2": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+                  "gyro_rad_s": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+                  "mag_ut": { "type": ["array", "null"], "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+                  "temp_c": { "type": ["number", "null"] }
+                }
+              },
+              "processed": {
+                "type": ["object", "null"],
+                "properties": {
+                  "quat_xyzw": { "type": "array", "items": { "type": "number" }, "minItems": 4, "maxItems": 4 },
+                  "linear_accel_m_s2": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+                  "gravity_m_s2": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+                  "euler_deg": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+                  "cal_accuracy": { "type": "integer", "minimum": 0, "maximum": 3 }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "type": { "const": "event.touch" } } },
+      "then": {
+        "required": ["payload"],
+        "properties": {
+          "payload": {
+            "type": "object",
+            "required": ["gesture", "x", "y"],
+            "properties": {
+              "gesture": { "type": "string", "enum": ["tap", "double_tap", "long_press", "swipe_left", "swipe_right", "swipe_up", "swipe_down"] },
+              "x": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+              "y": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "type": { "const": "error" } } },
+      "then": {
+        "required": ["payload"],
+        "properties": {
+          "payload": {
+            "type": "object",
+            "required": ["code", "message"],
+            "properties": {
+              "code": { "type": "string" },
+              "message": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+CotBot™ v02.00 — Attribution & Trademark Notice
+===============================================
+
+Product Name:   CotBot™
+Organization:   sci.engineer™ (SciEngineer Robotics Corporation)
+Author:         Mandeep Singh Bhatia, Founder
+Release:        v02.00
+Copyright:      Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
+
+1. REQUIRED ATTRIBUTION
+-----------------------
+When redistributing, modifying, building upon, publishing papers using, or selling
+hardware or software derived from CotBot™ v02.00, please retain this NOTICE file and
+include clear credit:
+
+    "Based on CotBot™ by sci.engineer™ — Author: Mandeep Singh Bhatia (Founder)."
+
+2. TRADEMARK NOTICE
+-------------------
+"CotBot™" and "sci.engineer™" are trademarks of Mandeep Singh Bhatia / SciEngineer
+Robotics Corporation. While the hardware designs (CERN-OHL-P-2.0), software &
+configurator (Apache-2.0), and documentation (CC BY 4.0) are permissively open-source
+and free for DIY, academic, and commercial use, third-party commercial products or
+derivatives must not be branded or marketed as official "CotBot™" or "sci.engineer™"
+products without written trademark permission. Factual compatibility statements (e.g.,
+"Compatible with CotBot™ by sci.engineer™") are welcomed.
+
+3. SEPARATE OPTIONAL MODULES & SOFTWARE
+---------------------------------------
+sci.engineer™ may develop and sell optional custom hardware modules, turnkey kits,
+or commercial software packages (such as WRAP™ / EnWRAP™) alongside this open
+platform. Purchasing optional modules is never required, and open-source use of
+CotBot™ v02.00 remains completely unrestricted.
+
+4. UPSTREAM OPEN-SOURCE CREDITS
+-------------------------------
+- AM-ARM200 kinematic & link-length architecture references the open-source
+  `liyiteng/AM-ARM` (`am-arm200pro`) 6+1 DOF arm specification, adapted for
+  CotBot™'s single-plate tabletop calibration rig, unified +210 mm bolted portal
+  towers, and PETG-HS OrcaSlicer printability profiles.
+- All third-party COTS hardware trademarks (Arduino®, ESP32®, Waveshare®, Feetech®,
+  Mean Well®, NVIDIA®, Raspberry Pi®, ROS 2, Gazebo, OrcaSlicer) belong to their
+  respective owners.
+
+5. EXPERIMENTAL DIY PROJECT — NO WARRANTY, NO GUARANTEE & NO LIABILITY
+----------------------------------------------------------------------
+CotBot™ v02.00 is an experimental, open-source DIY robotics project whose mechanical
+designs, 3D prints, laser-cut plates, electrical schematics, BOMs, firmware, and
+software have NOT yet been fully physically verified, corrected, or certified.
+Everything is provided strictly "AS IS" without warranty or guarantee of any kind.
+Builders and users are solely responsible for independent inspection, electrical and
+mechanical safety verification, battery handling, compliance, and safe operation, and
+voluntarily assume 100% of all associated risk. Neither Mandeep Singh Bhatia nor
+sci.engineer™ (SciEngineer Robotics Corporation) assumes any legal responsibility or
+liability for design safety, defects, injuries, fire, property damage, or other loss.
+Read DISCLAIMER.md in full before fabricating, wiring, or operating any part of CotBot™.
