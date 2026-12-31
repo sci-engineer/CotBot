@@ -5,6 +5,8 @@
 **Release:** `v02.00` (Unified-Grid Hybrid Architecture + Bundled Offline Configurator)  
 **License:** Permissive Open Source with Attribution — **CERN-OHL-P v2** (Hardware / CAD / 3MF / DXF) · **Apache-2.0** (Firmware / Host Libraries / ROS 2 / URDF / Configurator) · **CC BY 4.0** (Documentation & Media) — see [`LICENSE`](LICENSE), [`NOTICE`](NOTICE), and **[`DISCLAIMER.md`](DISCLAIMER.md)**.
 
+![CotBot v02.00 Modular Open-Source HRI & Manipulation Platform Family](configurator/static/renders/cotbot_v02_family_hero.png)
+
 > [!CAUTION]
 > **IMPORTANT NOTICE — EXPERIMENTAL DIY OPEN-SOURCE PROJECT (NOT YET FULLY VERIFIED)**  
 > **All designs, CAD/3MF/DXF files, BOMs, electrical schematics, firmware, host libraries, configurator outputs, and ROS 2 code in `CotBot™ v02.00` have NOT yet been fully physically built, bench-verified, corrected, or certified.** They are provided strictly **"AS IS" with NO guarantees, NO warranties, and NO safety certification of any kind**.  
@@ -90,6 +92,61 @@ release/v02.00/
 ---
 
 ## Supported `CotBot™ v02.00` Configurations (All 5 Builds)
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="walkthroughs/01-core-hybrid-desktop.md">
+        <img src="configurator/static/renders/cotbot_hybrid_core_ard.png" alt="Config 1: Core Hybrid Desktop" width="100%" />
+      </a><br />
+      <strong>1. Core Hybrid Desktop (<code>core</code>)</strong><br />
+      4-Tier Hybrid · UNO Q 5&quot; Stereo · <strong>$739.71</strong><br />
+      <a href="walkthroughs/01-core-hybrid-desktop.md">Walkthrough</a> · <a href="mechanical/schematics/01-core-hybrid-desktop.md">Schematic</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="walkthroughs/02-tabletop-am200-unified-5tier.md">
+        <img src="configurator/static/renders/cotbot_tabletop_am200.png" alt="Config 2: Tabletop Dual AM-ARM200" width="100%" />
+      </a><br />
+      <strong>2. Tabletop Dual <code>AM-ARM200</code> (<code>tabletop_am200</code>)</strong><br />
+      Unified 5-Tier · +210 mm Towers · <strong>$1,503.36</strong><br />
+      <a href="walkthroughs/02-tabletop-am200-unified-5tier.md">Walkthrough</a> · <a href="mechanical/schematics/02-tabletop-dual-am200.md">Schematic</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="walkthroughs/04-mobile-diff-scissor-dual-am200.md">
+        <img src="configurator/static/renders/cotbot_mobile_am200_desk.png" alt="Config 3: Full Mobile 19-DOF" width="100%" />
+      </a><br />
+      <strong>3. Full Mobile 19-DOF (<code>mobile_am200</code>)</strong><br />
+      Rocker Base + Scissor Lift + Dual Arms · <strong>$2,598.26</strong><br />
+      <a href="walkthroughs/04-mobile-diff-scissor-dual-am200.md">Walkthrough</a> · <a href="mechanical/schematics/04-full-mobile-am200.md">Schematic</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="walkthroughs/03-mobile-base-and-scissor-lift.md">
+        <img src="configurator/static/renders/cotbot_mobility_diff_base.png" alt="Config 5a: 2-Deck Mobile Diff-Drive Base" width="100%" />
+      </a><br />
+      <strong>5a. 2-Deck Mobile Base (<code>mobile_base</code>)</strong><br />
+      BLDC Hubs · Front/Rear 35° Cliff ToF · <strong>$687.40</strong><br />
+      <a href="walkthroughs/03-mobile-base-and-scissor-lift.md">Walkthrough</a> · <a href="mechanical/schematics/03-mobile-base-and-scissor-lift.md">Schematic</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="walkthroughs/03-mobile-base-and-scissor-lift.md">
+        <img src="configurator/static/renders/cotbot_mobility_base_scissor_lift.png" alt="Config 5b: Mobile Base + TR12x2 Scissor Lift" width="100%" />
+      </a><br />
+      <strong>5b. Mobile Base + Scissor Lift</strong><br />
+      60 mm Mezzanine · 355 mm TR12×2 Lift · <strong>$1,020.90</strong><br />
+      <a href="walkthroughs/03-mobile-base-and-scissor-lift.md">Walkthrough</a> · <a href="mechanical/schematics/03-mobile-base-and-scissor-lift.md">Schematic</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="walkthroughs/05-low-cost-3dp-mcu-core.md">
+        <img src="configurator/static/renders/cotbot_desktop_core.png" alt="Config 4: Low-Cost 100% 3DP MCU Core" width="100%" />
+      </a><br />
+      <strong>4. Low-Cost 100% 3DP MCU Core (<code>mcu_core</code>)</strong><br />
+      ESP32-P4 · 4.3&quot; LCD · Zero Laser Cut · <strong>$427.38</strong><br />
+      <a href="walkthroughs/05-low-cost-3dp-mcu-core.md">Walkthrough</a> · <a href="mechanical/schematics/05-low-cost-mcu-core-3dp.md">Schematic</a>
+    </td>
+  </tr>
+</table>
 
 | # | Config ID | Configuration | Footprint & Height | DIY COTS Est. (USD) | Primary Use Case |
 |---:|---|---|---|---:|---|
