@@ -1,4 +1,9 @@
-"""ROS 2 hardware driver node for dual LeRobot SO-101 arms (12x ST3215 serial bus servos).
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
+"""ROS 2 hardware driver node for optional dual LeRobot SO-101 arms (12x ST3215 serial bus servos).
+
+Upstream references: TheRobotStudio/SO-ARM100 (https://github.com/TheRobotStudio/SO-ARM100, Apache-2.0)
+and Hugging Face LeRobot (https://github.com/huggingface/lerobot, Apache-2.0).
 
 Subscribes to the exact same JointTrajectory topics as Gazebo Sim's ros2_control controllers so
 all high-level bimanual & MoveIt 2 code runs identically in Gazebo and on real hardware:

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """High-performance threaded video frame reader for SBCs (Jetson / RPi 5 / VENTUNO Q) & desktops.
 
 Features:

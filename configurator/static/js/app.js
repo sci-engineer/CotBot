@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 /* CotBot™ v02.00 Robot Configurator — Pure Static HTML/JS Client & Live SVG Blueprint Engine */
 
 const state = {

@@ -1,5 +1,7 @@
 # CotBot™ `v02.00` — Flat-Pack Laser-Cut Plates (`mechanical/laser-cut/`)
 
+**CotBot™** by **`sci.engineer™`** · Author: **Mandeep Singh Bhatia** (Founder) · **License:** CERN-OHL-P-2.0 (`.dxf` / `.svg`) · CC BY 4.0 (Docs)
+
 **100% flat 2D laser-cut panels — zero sheet-metal bending, zero welding, zero CNC milling.** Every mobile & hybrid plate fits standard `500 × 500 mm` laser cutting beds (`≤ 480 × 480 mm`), except the single-piece `600 × 330 mm` Tabletop Calibration Plate.
 
 ---

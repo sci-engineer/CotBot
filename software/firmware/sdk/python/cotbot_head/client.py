@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Zero-dependency HTTP/REST client for CotBot Head Protocol v1."""
 
 from __future__ import annotations

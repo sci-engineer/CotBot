@@ -1,5 +1,7 @@
 # CotBot™ `v02.00` — Worldwide COTS Mechanical Parts & Dimensions (`mechanical/cots-parts/`)
 
+**CotBot™** by **`sci.engineer™`** · Author: **Mandeep Singh Bhatia** (Founder) · **License:** CC BY 4.0
+
 Every bearing, aluminum extrusion, steel shaft, leadscrew, spring, wheel, caster, servo, gearmotor, limit switch, screw, nut, and heat-set insert in **CotBot™ `v02.00`** is a **100% worldwide off-the-shelf (COTS)** standard part (`M2` / `M3` / `M4` / `M5` / `M6` / `M8`; **`M2.5` is eliminated**).
 
 - **Detailed Fasteners, Captive Nuts & Heat-Set Inserts Guide:** [`fasteners-and-inserts.md`](fasteners-and-inserts.md)

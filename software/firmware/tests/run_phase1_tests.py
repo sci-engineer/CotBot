@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Automated Phase 1 verification suite for CotBot Head Firmware, Security, HAL/IMU & SDK."""
 
 from __future__ import annotations

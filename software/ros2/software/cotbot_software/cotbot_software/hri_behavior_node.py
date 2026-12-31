@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Eye-first CotBot HRI behavior node (works identically in Gazebo Sim and on real hardware).
 
 - Listens to /cotbot/head/radar_presence & /cotbot/head/tof_min_range

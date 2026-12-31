@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Zero-dependency asyncio RFC 6455 WebSocket client for CotBot `/v1/ws`."""
 
 from __future__ import annotations

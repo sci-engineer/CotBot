@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Launch Gazebo Sim + CotBot URDF + ros_gz_bridge + matching ros2_control controllers.
 
 Usage:

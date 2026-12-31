@@ -1,5 +1,7 @@
 # CotBot Head ROS 2 (Humble/Jazzy) & Gazebo Bridge (`firmware/sdk/ros2/`)
 
+**CotBot™** by **`sci.engineer™`** · Author: **Mandeep Singh Bhatia** (Founder) · **License:** Apache-2.0
+
 Thin transport-agnostic ROS 2 bridge node connecting any CotBot Head (`mcu-mod`, `ard-mod`, or `--sim`) over USB-NCM or Wi-Fi to standard ROS 2 / Gazebo topics.
 
 ## Topic Mapping

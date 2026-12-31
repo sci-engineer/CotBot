@@ -1,5 +1,7 @@
 # CotBot Host Software Suite (`host-software/`)
 
+**CotBot™** by **`sci.engineer™`** · Author: **Mandeep Singh Bhatia** (Founder) · **License:** Apache-2.0
+
 Cross-platform (**Linux x86_64/ARM64, macOS, Windows**), **ROS 2-independent** host libraries, desktop GUI, browser Web Console, CLI test/OTA tools, and ROS 2 / OpenCV examples for controlling **CotBot `mcu-mod` (ESP32-P4)** and **`ard-mod` (Arduino UNO Q)** heads over **USB-NCM Ethernet (`10.42.0.2`)** or **Wi-Fi (`cotbot-head.local`)**.
 
 Designed for **low CPU & memory footprint on embedded SBCs** (`Raspberry Pi 5`, `Arduino VENTUNO Q`, `NVIDIA Jetson Orin Nano / NX / AGX Orin`):

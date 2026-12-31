@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Shared CotBot Head Protocol v1 constants — synced 1:1 with `protocol_constants.h`."""
 
 PROTOCOL_VERSION = "1.0.0"

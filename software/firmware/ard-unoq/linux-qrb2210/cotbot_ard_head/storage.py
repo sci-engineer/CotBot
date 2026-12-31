@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Atomic namespaced asset storage for CotBot Head (images, animations, audio, motions, calibration)."""
 
 from __future__ import annotations

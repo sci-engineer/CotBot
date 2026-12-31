@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Example 05 (ROS 2 Humble/Jazzy): Full CotBot Head ROS 2 node powered by `cotbot_host`.
 
 Publishes:

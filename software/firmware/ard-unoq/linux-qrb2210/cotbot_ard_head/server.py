@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Authenticated unified /v1 HTTP/REST + WebSocket (/v1/ws) asyncio server for CotBot Head."""
 
 from __future__ import annotations

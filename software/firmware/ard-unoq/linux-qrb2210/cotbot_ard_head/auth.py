@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Constant-time Bearer / X-API-Key authentication & role-based access control (RBAC)."""
 
 from __future__ import annotations

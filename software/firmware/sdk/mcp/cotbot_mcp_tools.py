@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """LLM / Model Context Protocol (MCP) tool definitions & dispatcher for CotBot Head.
 
 Works identically across `mcu-mod` (ESP32-P4), `ard-mod` (Arduino UNO Q), and `--sim`

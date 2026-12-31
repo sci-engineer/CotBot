@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 /* CotBot™ v02.00 Pure-JavaScript Configuration, Pricing, Visual Metadata & Export Engine.
  *
  * 1:1 client-side port of:

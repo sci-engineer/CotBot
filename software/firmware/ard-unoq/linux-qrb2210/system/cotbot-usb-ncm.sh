@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 # Configure Arduino UNO Q (QRB2210 Linux) USB-C port as a driverless CDC-NCM USB Ethernet Gadget
 # (usb0 = 10.42.0.2/24) over the CotBot base USB 3.2 hub (5V-cut adaptor_1).
 set -euo pipefail

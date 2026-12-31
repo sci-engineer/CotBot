@@ -1,5 +1,7 @@
 # CotBot™ `v02.00` Web Configurator (`cotbot-configure/`)
 
+**CotBot™** by **`sci.engineer™`** · Author: **Mandeep Singh Bhatia** (Founder) · **License:** Apache-2.0 (App) · CC BY 4.0 (Docs) · `AM-ARM200` attribution: [`liyiteng/AM-ARM`](https://github.com/liyiteng/AM-ARM) (`Apache-2.0`)
+
 **100% pure static HTML, CSS, and vanilla JavaScript** web application (zero backend server, zero Python virtual environment, zero external CDN dependencies) for configuring **CotBot™ `v02.00`** robot builds and standalone sub-assemblies (Unified-Grid Hybrid Architecture, aligned 1:1 with [`mechanical/schematics/README.md`](../mechanical/schematics/README.md) & [`mechanical/README.md`](../mechanical/README.md)).
 
 Visualizes your selected robot in real time (live interactive SVG technical blueprint + studio CAD render), enforces the exact same configuration rules as [`mechanical/bom/`](../mechanical/bom/README.md), displays PETG-HS print budgets / laser-cut plate counts / ROS 2 URDFs, applies **5 regional seed price profiles** or **custom uploaded `user-price-profile` files** in-browser, provides one-click **Markdown Electrical Schematic downloads (`.md`)** for your chosen configuration, and generates a single client-side **`.zip` BOM + Schematic bundle** containing:

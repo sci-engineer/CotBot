@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Thread-safe reactive state store for CotBot Head identity, capabilities, sensors & status."""
 
 from __future__ import annotations

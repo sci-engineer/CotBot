@@ -1,4 +1,7 @@
-# MediaMTX configuration template for CotBot ard-mod stereo & single H.264 streams
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
+# MediaMTX (https://github.com/bluenviron/mediamtx, MIT) configuration template
+# for CotBot™ ard-mod stereo & single H.264 streams.
 # Serves RTSP (:8554) and browser-native WebRTC WHEP (:8889) from GStreamer V4L2 hardware H.264.
 rtspAddress: :8554
 webrtcAddress: :8889

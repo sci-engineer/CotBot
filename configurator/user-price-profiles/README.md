@@ -1,5 +1,7 @@
 # CotBot™ User Price Profiles (`user-price-profiles/`)
 
+**CotBot™** by **`sci.engineer™`** · Author: **Mandeep Singh Bhatia** (Founder) · **License:** CC BY 4.0 / Apache-2.0
+
 Use these starter templates to customize part prices for your own region, local suppliers, bulk discounts, or custom currency (USD, CAD, INR, EUR, GBP, AUD, JPY, …), then upload the edited file in the **CotBot™ Web Configurator** to compute BOM totals and download your customized ZIP bundle.
 
 ## Included Templates

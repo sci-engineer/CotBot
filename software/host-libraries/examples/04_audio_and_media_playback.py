@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Example 04 (ROS 2 Independent): Upload & play audio, images, animations & motion choreography."""
 
 import json

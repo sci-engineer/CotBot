@@ -1,4 +1,6 @@
-# CotBot `v02.00` — Markdown Electrical Schematics & Wiring Specifications
+# CotBot™ `v02.00` — Markdown Electrical Schematics & Wiring Specifications
+
+**CotBot™** by **`sci.engineer™`** · Author: **Mandeep Singh Bhatia** (Founder) · **License:** CC BY 4.0 (Docs) · CERN-OHL-P-2.0 (Hardware)
 
 > **Replaces Legacy KiCad Files:** All CotBot `v02.00` electrical architectures, power trees, bus topologies, pin-to-pin wiring tables, fuse ratings, and pre-power bench checklists are maintained here as version-controlled **Mermaid graphs + structured Markdown tables** — readable directly on GitHub, in any editor, and offline inside `release/v02.00/mechanical/schematics/`.
 

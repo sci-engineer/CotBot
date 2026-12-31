@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Coordinated CotBot tabletop bimanual SO-101 + Arduino head demo sequence.
 
 Works identically in Gazebo Sim and on real CotBot hardware via teleop_manager_node topics.

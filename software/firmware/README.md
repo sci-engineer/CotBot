@@ -1,5 +1,7 @@
 # CotBot Head Firmware & Host SDK Workspace (`firmware/`)
 
+**CotBot™** by **`sci.engineer™`** · Author: **Mandeep Singh Bhatia** (Founder) · **License:** Apache-2.0
+
 Unified IP-native streaming & HRI control firmware for **CotBot's** Phase 1 flagship **Arduino UNO Q (`ard-mod`)** dual-processor head over **USB-NCM Ethernet (`10.42.0.2`)** or **Wi-Fi (`cotbot-head.local`)**, plus the **Mobility & Scissor Lift** safety controller. *(The deferred low-cost ESP32-P4 Core-only firmware lives separately in `cotbot-mcu-core/firmware/mcu-esp32p4/`.)*
 
 ## Project Layout

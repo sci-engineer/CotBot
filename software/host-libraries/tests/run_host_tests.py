@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Automated end-to-end test suite for CotBot Host Software (Library, Video, Audio, Web, CLI, GUI & Examples)."""
 
 from __future__ import annotations

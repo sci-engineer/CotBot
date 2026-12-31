@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Example 03 (ROS 2 Independent): Handling raw-only vs. on-chip processed IMUs + 8x8 ToF."""
 
 import math

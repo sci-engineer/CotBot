@@ -1,5 +1,7 @@
 # CotBot™ `v02.00` — Bills of Materials (`mechanical/bom/`)
 
+**CotBot™** by **`sci.engineer™`** · Author: **Mandeep Singh Bhatia** (Founder) · **License:** CERN-OHL-P-2.0 / CC BY 4.0
+
 All BOM files below are generated directly from the canonical `v02.00` catalog (`121` parts across `24` modules and `5` configurations) and match the bundled offline **[`../../configurator/index.html`](../../configurator/index.html)** app 100% cent-for-cent.
 
 > **Need regional pricing (`EUR` / `GBP` / custom supplier quotes) or custom options (e.g., cordless batteries, single arm, audio toggle)?** Open [`../../configurator/index.html`](../../configurator/index.html) offline in your browser and download a tailored `.zip` BOM bundle.

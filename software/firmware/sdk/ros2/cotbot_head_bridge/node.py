@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """ROS 2 Humble/Jazzy bridge node scaffold for CotBot Head Protocol v1.
 
 Requires `rclpy` + `sensor_msgs` + `geometry_msgs` + `std_msgs` inside a sourced ROS 2 workspace.

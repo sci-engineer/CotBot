@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 /**
  * @file rt_controller.h
  * @brief Hardware-abstracted real-time motion/safety/sensor controller for STM32U585.

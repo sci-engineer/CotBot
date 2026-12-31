@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Pluggable hardware backends for CotBot Head Daemon (SimHeadBackend + UnoQHardwareBackend)."""
 
 from __future__ import annotations

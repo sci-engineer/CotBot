@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 /* Zero-dependency PKZIP 2.0 (Store method 0 + IEEE 802.3 CRC-32 + UTF-8 flag) writer.
  * Runs 100% client-side in any modern browser (file:// or HTTP) with zero external libraries.
  */

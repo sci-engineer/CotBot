@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """ROS 2 hardware driver node for CotBot Arduino UNO Q / ESP32-P4 streaming heads.
 
 Bridges the authenticated CotBot Head REST/WebSocket API (`cotbot_host.CotBotHead`)

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Launch RViz2 + robot_state_publisher + joint_state_publisher_gui for CotBot."""
 
 from pathlib import Path

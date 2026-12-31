@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Minimal, RFC 6455 compliant asyncio WebSocket helper (zero external dependencies)."""
 
 from __future__ import annotations

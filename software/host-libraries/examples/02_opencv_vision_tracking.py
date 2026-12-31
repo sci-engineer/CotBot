@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Example 02 (ROS 2 Independent): SBC-optimized OpenCV vision tracking driving pan/tilt + gaze.
 
 Uses `VideoStreamReader` (threaded latest-frame HW-decoded RTSP on Jetson / RPi 5 / VENTUNO Q

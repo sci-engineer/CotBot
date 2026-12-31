@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """CLI entry point for Authenticated CotBot Head Daemon with pluggable hardware drivers."""
 
 from __future__ import annotations

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Pluggable hardware driver abstractions (ABC) so CotBot works with interchangeable sensors & actuators.
 
 Highlights:

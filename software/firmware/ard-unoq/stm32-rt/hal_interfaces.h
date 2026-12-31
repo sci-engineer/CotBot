@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 /**
  * @file hal_interfaces.h
  * @brief Hardware-independent C++ driver interfaces for Arduino UNO Q STM32U585 RT-MCU.

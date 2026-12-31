@@ -32,8 +32,8 @@ or commercial software packages (such as WRAP™ / EnWRAP™) alongside this ope
 platform. Purchasing optional modules is never required, and open-source use of
 CotBot™ v02.00 remains completely unrestricted.
 
-4. UPSTREAM OPEN-SOURCE CREDITS
--------------------------------
+4. UPSTREAM OPEN-SOURCE CREDITS & ECOSYSTEM ATTRIBUTIONS
+--------------------------------------------------------
 - AM-ARM200 6+1 DOF Robotic Arm:
     Original Project: AM-ARM (AM-ARM200 / am-arm200pro)
     Author:           Li Yiteng (liyiteng)
@@ -47,9 +47,34 @@ CotBot™ v02.00 remains completely unrestricted.
                       OrcaSlicer .3mf print profiles, single-plate tabletop &
                       unified +210 mm bolted portal towers, parallel J1-J3 power
                       trunking, and ROS 2 / MoveIt 2 dual-arm URDF/SRDF integration.
-- All third-party COTS hardware trademarks (Arduino®, ESP32®, Waveshare®, Feetech®,
-  Mean Well®, NVIDIA®, Raspberry Pi®, ROS 2, Gazebo, OrcaSlicer) belong to their
-  respective owners.
+
+- SO-ARM100 / SO-101 & LeRobot (Optional Arm & Ecosystem Compatibility):
+    Original Projects: TheRobotStudio/SO-ARM100 (https://github.com/TheRobotStudio/SO-ARM100, Apache-2.0)
+                       Hugging Face LeRobot (https://github.com/huggingface/lerobot, Apache-2.0)
+    CotBot™ Usage:     Referenced for optional compatibility in Servo Bus #2/#3
+                       schematics and the optional ROS 2 dual_arm_driver_node.py.
+
+- Open-Source CAD, Slicer & Streaming Tools Referenced (Not Bundled):
+    - build123d (https://github.com/gumyr/build123d, Apache-2.0) — parametric B-rep
+      CAD framework used to generate CotBot™'s .3mf, .dxf, and .svg fabrication files.
+    - OrcaSlicer (https://github.com/SoftFever/OrcaSlicer, AGPL-3.0) — target slicer
+      for CotBot™'s original standalone process/filament presets in
+      mechanical/3d-print/orcaslicer-profiles/.
+    - MediaMTX (https://github.com/bluenviron/mediamtx, MIT) — referenced by the
+      configuration template software/firmware/ard-unoq/linux-qrb2210/system/mediamtx.yml
+      for optional RTSP/WebRTC camera streaming.
+    - Voron Design (https://github.com/VoronDesign) — referenced solely for optional
+      dimensional compatibility with M3x5x4.6 mm Voron/Ruthex heat-set inserts.
+
+- Third-Party Hardware & Ecosystem Trademarks:
+    All third-party hardware, silicon, software, and community trademarks — including
+    Arduino®, STMicroelectronics® (STM32®, Nucleo), Espressif® (ESP32®), Qualcomm®,
+    Waveshare®, Feetech®, Mean Well®, NVIDIA®, Raspberry Pi®, SparkFun® (Qwiic®),
+    Adafruit®, CEVA® (Hillcrest Labs BNO085/BNO086), Texas Instruments (INA226),
+    NXP (TJA1051), Microchip (EMC2101), Bambu Lab®, Prusa®, Sovol®, Ruthex®,
+    ROS 2, MoveIt 2, Nav2, Gazebo, GStreamer, PipeWire, Mermaid, and OrcaSlicer —
+    belong to their respective owners. CotBot™ is an independent open-source project
+    and is not endorsed by or affiliated with those trademark holders.
 
 5. EXPERIMENTAL DIY PROJECT — NO WARRANTY, NO GUARANTEE & NO LIABILITY
 ----------------------------------------------------------------------

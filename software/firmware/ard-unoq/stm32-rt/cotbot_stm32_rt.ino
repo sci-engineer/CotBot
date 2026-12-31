@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 /**
  * @file cotbot_stm32_rt.ino
  * @brief CotBot ard-mod STM32U585 Real-Time Coprocessor Firmware (Phase 1 Bring-Up).

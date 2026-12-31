@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Cross-platform audio framing (`CBA1`), WAV file I/O & optional live mic/speaker streaming."""
 
 from __future__ import annotations

@@ -1,5 +1,7 @@
 # CotBot Head Host SDK & Integrations (`firmware/sdk/`)
 
+**CotBot™** by **`sci.engineer™`** · Author: **Mandeep Singh Bhatia** (Founder) · **License:** Apache-2.0
+
 Transport-agnostic host libraries and ecosystem adapters talking to **any** CotBot Head (`mcu-mod` ESP32-P4, `ard-mod` Arduino UNO Q, or `--sim`) over **USB-NCM Ethernet (`10.42.0.2`)** or **Wi-Fi (`cotbot-head.local`)**.
 
 | Folder | Purpose |

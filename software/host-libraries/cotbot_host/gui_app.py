@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Lightweight cross-platform Python Desktop GUI for CotBot Head (`cotbot-gui`).
 
 Built on Tkinter + Pillow (+ optional OpenCV RTSP & sounddevice live mic) for low-RAM

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Cross-platform firmware packaging & OTA update helpers for CotBot `mcu-mod` & `ard-mod`."""
 
 from __future__ import annotations

@@ -1,5 +1,7 @@
 # CotBot `ard-mod` Firmware (`Arduino UNO Q`: `QRB2210` Linux + `STM32U585` RT-MCU)
 
+**CotBot™** by **`sci.engineer™`** · Author: **Mandeep Singh Bhatia** (Founder) · **License:** Apache-2.0
+
 Standalone dual-processor firmware for the **CotBot `ard-mod` Stereo V-SLAM Head** (`Arduino UNO Q` + Media Carrier `ASX00083` + Breakout Carrier `ASX00085` + `5.0"` Waveshare `5-DSI-TOUCH-A` + dual `IMX219` AF cameras + `FDCAN1`).
 
 Implements the exact same CotBot Head Protocol v1 ([`../protocol/openapi.yaml`](../protocol/openapi.yaml)) as `mcu-esp32p4`.

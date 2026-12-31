@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Zero-dependency Cross-Platform Browser Web Console for CotBot Head (`cotbot-web`).
 
 Exposes every CotBot Head capability (live MJPEG camera stream, pan/tilt, 8x8 ToF heatmap,

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025-2026 Mandeep Singh Bhatia / sci.engineer™
 """Small Python CLI test apps & firmware diagnostic/OTA tools (`cotbot-ctl`)."""
 
 from __future__ import annotations

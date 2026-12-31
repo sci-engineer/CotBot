@@ -1,5 +1,7 @@
 # CotBot™ `v02.00` — 3D-Printable Parts (`mechanical/3d-print/`)
 
+**CotBot™** by **`sci.engineer™`** · Author: **Mandeep Singh Bhatia** (Founder) · **License:** CERN-OHL-P-2.0 (Hardware / `.3mf`) · CC BY 4.0 (Docs)
+
 Every `.3mf` file in this folder is **pre-oriented flat on `Z = 0`** and embeds printer-agnostic **`Metadata/model_settings.config`** per-object overrides (walls, infill, seam, and tuned PETG-HS `SLIM30-ULTRA` supports strictly where needed) with **zero `project_settings.config` printer lock-in**.
 
 ---

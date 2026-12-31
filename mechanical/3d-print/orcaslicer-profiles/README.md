@@ -1,5 +1,7 @@
 # CotBot — One-Click Universal OrcaSlicer Process Presets (Profiles A–F & PETG-HS Support Presets)
 
+**CotBot™** by **`sci.engineer™`** · Author: **Mandeep Singh Bhatia** (Founder) · **License:** CC BY 4.0 / CERN-OHL-P-2.0 · Target slicer: [`OrcaSlicer`](https://github.com/SoftFever/OrcaSlicer)
+
 These printer-agnostic **Process Presets** (`compatible_printers: []`, `0.4 mm` nozzle) work on **any FDM printer** in **OrcaSlicer** or **Bambu Studio** (Sovol SV06 Plus ACE, Bambu Lab A1/P1/X1, Prusa MK3/MK4, Voron, Creality, Elegoo, QIDI, etc.) **without modifying or overriding your printer or filament profile**.
 
 > **Full PETG-HS Easy-Release Support Reference (`SLIM30+`, `SLIM30-ULTRA`, `T4` Snug & Filament Cooling):** See **[`petg-hs-support-parameters.md`](petg-hs-support-parameters.md)** for copy-pasteable parameter tables, Python reuse snippets, and troubleshooting for future parts that require supports.
