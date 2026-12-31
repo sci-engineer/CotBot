@@ -34,10 +34,19 @@ CotBot™ v02.00 remains completely unrestricted.
 
 4. UPSTREAM OPEN-SOURCE CREDITS
 -------------------------------
-- AM-ARM200 kinematic & link-length architecture references the open-source
-  `liyiteng/AM-ARM` (`am-arm200pro`) 6+1 DOF arm specification, adapted for
-  CotBot™'s single-plate tabletop calibration rig, unified +210 mm bolted portal
-  towers, and PETG-HS OrcaSlicer printability profiles.
+- AM-ARM200 6+1 DOF Robotic Arm:
+    Original Project: AM-ARM (AM-ARM200 / am-arm200pro)
+    Author:           Li Yiteng (liyiteng)
+    Repository:       https://github.com/liyiteng/AM-ARM
+    Upstream License: Apache License, Version 2.0 (Apache-2.0)
+    CotBot™ Usage:    CotBot™'s AM-ARM200 arm kinematics, link-length architecture,
+                      and dual-arm actuator specification (3x STS3095 + 4x STS3215)
+                      are derived from and credit the open-source liyiteng/AM-ARM
+                      project, with CotBot™ adaptations for parametric build123d
+                      CAD links, integrated wrist camera mounting, PETG-HS
+                      OrcaSlicer .3mf print profiles, single-plate tabletop &
+                      unified +210 mm bolted portal towers, parallel J1-J3 power
+                      trunking, and ROS 2 / MoveIt 2 dual-arm URDF/SRDF integration.
 - All third-party COTS hardware trademarks (Arduino®, ESP32®, Waveshare®, Feetech®,
   Mean Well®, NVIDIA®, Raspberry Pi®, ROS 2, Gazebo, OrcaSlicer) belong to their
   respective owners.

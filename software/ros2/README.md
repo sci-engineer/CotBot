@@ -12,6 +12,8 @@ All models follow **REP-103** (`+X` forward, `+Y` left, `+Z` up; SI `m / kg / ra
 | **2** | **`cotbot_tabletop_am200_ard`** | Single-Plate `600 × 330 mm` Tabletop + `plinth_mobility` + Bolted `+210 mm` Towers + Dual `AM-ARM200` (`6+1` DOF ea) + `ard-mod` Stereo Head | **16** | `controllers_tabletop_am200.yaml` |
 | **3** | **`cotbot_mobile_am200_ard`** | 3-Deck Diff-Drive Mobility Base (`Ø152 mm` wheels, `536 mm` track) + `TR12×2` Scissor Lift (`0..0.355 m`) + `plinth_mobility` + Elevated `+210 mm` Dual `AM-ARM200` + `ard-mod` Stereo Head | **19** | `controllers_mobile_am200.yaml` |
 
+> **Upstream Arm Attribution:** The `AM-ARM200` (`6+1` DOF) arm kinematics and link geometry referenced by `cotbot_tabletop_am200_ard` and `cotbot_mobile_am200_ard` are based on the open-source **[`AM-ARM` (`AM-ARM200`) project by Li Yiteng (`liyiteng`)](https://github.com/liyiteng/AM-ARM)** (**Apache-2.0**).
+
 ## 2. Drivers & Standalone Examples
 
 - **`drivers/cotbot_drivers/`:**

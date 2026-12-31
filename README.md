@@ -19,6 +19,8 @@
 
 > **Open Core, Zero Lock-In:** `sci.engineer™` may offer separate optional commercial add-on modules and specialized robotics software (`WRAP™` / `EnWRAP™`) for teams that want turnkey extensions, **without ever restricting the free, open use, modification, or sharing of CotBot™**.
 
+> **Upstream Open-Source Credit (`AM-ARM200`):** CotBot™'s `6+1` DOF manipulators (`mechanical/3d-print/am-arm200/` & dual-arm configurations) are based on the open-source **[`AM-ARM` (`AM-ARM200`) project by Li Yiteng (`liyiteng`)](https://github.com/liyiteng/AM-ARM)** (**Apache License 2.0**), adapted for CotBot™'s unified `+210 mm` towers, PETG-HS `.3mf` print profiles, wrist camera bracket, parallel `J1–J3` power trunk, and ROS 2 / MoveIt 2 integration — see [`NOTICE`](NOTICE) and [`mechanical/3d-print/am-arm200/README.md`](mechanical/3d-print/am-arm200/README.md).
+
 > **Verification Status & Pre-Build Checklist (Yet to Be Fully Physically Verified):**  
 > All parametric CAD assemblies (`0` OCCT interference overlaps), `124` PETG-HS `.3mf` print files (`101` flagship Unified-Grid Hybrid + `23` optional Low-Cost 100% 3DP Core-Only), `32` flat `.dxf` plates + `10` `.svg` sheets, the bundled offline HTML/JS **`configurator/`** app (`100%` Python ↔ C99 ↔ JS parity), firmware unit tests, and REP-103 ROS 2 + MoveIt 2 URDF/SRDF models have been checked in **CAD, slicer/DFM, and offline software tests ONLY**. **Full physical end-to-end hardware, electrical, thermal, and software verification, corrections, and updates are still in progress.** Before ordering parts or powering on, work through the full checklist in **[`DISCLAIMER.md`](DISCLAIMER.md)**:
 > - [ ] Independently verify DXF dimensions/kerf, test-print small gear/fit coupons in dry PETG-HS, and confirm single-start `TR12×2` leadscrew (never `TR12×8`/ballscrew).
@@ -67,7 +69,7 @@ release/v02.00/
 │   │   ├── hybrid/                    #   28 support-free (0.00 g) hybrid base, cheeks (90/86/78/19 mm) & 15 grid trays
 │   │   ├── common/                    #   24 shared core parts (250 mm neck_yoke, head_rear, gears, 5x SBC trays)
 │   │   ├── head-ard-mod/              #   7 flagship Arduino UNO Q + Media Carrier 72 mm Stereo Head .3mf files
-│   │   ├── am-arm200/                 #   8 AM-ARM200 (6+1 DOF, 52 cm, 1 kg) arm link .3mf files
+│   │   ├── am-arm200/                 #   8 AM-ARM200 (6+1 DOF, 52 cm, 1 kg) arm link .3mf files + upstream README (liyiteng/AM-ARM)
 │   │   ├── mobility-diff-base/        #   34 mobility BLDC hub & NEMA 23 pods, 12 swappable lower-deck & rib-rack L-shelf trays, Front/Rear 35-deg VL53L5CX cliff ToF mounts, lift gears/KW12 limits/ToF, plinth_mobility, collars, clamps & skis
 │   │   └── low-cost-mcu-core-3dp/     #   23 self-contained 100% 3DP Core-only ESP32-P4 .3mf files (0 laser cutting)
 │   ├── laser-cut/                     # 32 flat-pack .dxf plates + 10 .svg sheets (zero bending, zero welding!)

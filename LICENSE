@@ -16,7 +16,14 @@ standard permissive open-source licenses requiring attribution, with trademarks 
      Creative Commons Attribution 4.0 International (CC BY 4.0)
      SPDX-License-Identifier: CC-BY-4.0
 
-  4. TRADEMARKS, NO WARRANTY & LIMITATION OF LIABILITY (see NOTICE & DISCLAIMER.md):
+  4. UPSTREAM OPEN-SOURCE ATTRIBUTION (AM-ARM200 Manipulator):
+     The AM-ARM200 6+1 DOF robotic arm kinematics and link architecture included in
+     mechanical/3d-print/am-arm200/ and referenced across CotBot™ assemblies/URDFs
+     are based on the open-source AM-ARM (AM-ARM200) project by Li Yiteng (liyiteng):
+     https://github.com/liyiteng/AM-ARM — originally licensed under Apache License 2.0
+     (Apache-2.0). See NOTICE and mechanical/3d-print/am-arm200/README.md for full credit.
+
+  5. TRADEMARKS, NO WARRANTY & LIMITATION OF LIABILITY (see NOTICE & DISCLAIMER.md):
      "CotBot™" and "sci.engineer™" are trademarks of Mandeep Singh Bhatia / SciEngineer
      Robotics Corporation. Permissive open-source licenses do NOT grant trademark rights
      beyond factual attribution (e.g., "Based on CotBot™ by sci.engineer™").
